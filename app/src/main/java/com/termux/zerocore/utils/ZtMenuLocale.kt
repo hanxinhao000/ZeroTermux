@@ -1,6 +1,7 @@
 package com.termux.zerocore.utils
 
 import android.content.Context
+import android.os.Build
 
 /**
  * 左侧菜单 assets 子目录：cn / en / in。
@@ -13,8 +14,15 @@ object ZtMenuLocale {
 
     @JvmStatic
     fun assetSubdir(context: Context): String {
-        val locale = context.resources.configuration.locales[0]
-        return assetSubdir(locale.language)
+        val configuration = context.resources.configuration
+        // Android 6 没有 locales，走旧的 locale
+        val language = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            configuration.locales[0].language
+        } else {
+            @Suppress("DEPRECATION")
+            configuration.locale.language
+        }
+        return assetSubdir(language)
     }
 
     @JvmStatic

@@ -33,6 +33,7 @@ import com.termux.zerocore.filetype.MyZFileOperateListener;
 import com.termux.zerocore.ftp.utils.UserSetManage;
 import com.termux.zerocore.libsu.LibSuManage;
 import com.termux.zerocore.utils.ClipBoardUtil;
+import com.termux.zerocore.clipboard.LegacyClipboardStartup;
 import com.zp.z_file.common.ZFileManageHelp;
 import com.zp.z_file.content.ZFileConfiguration;
 import com.zp.z_file.util.LogUtils;
@@ -51,6 +52,13 @@ import okhttp3.OkHttpClient;
 public class TermuxApplication extends XHApplication {
 // @}
     private static final String LOG_TAG = "TermuxApplication";
+
+    @Override
+    protected void attachBaseContext(Context base) {
+        super.attachBaseContext(base);
+        // 先搬走超大的旧历史，别让启动流程读爆内存
+        LegacyClipboardStartup.prepare(base);
+    }
 
     public void onCreate() {
         super.onCreate();

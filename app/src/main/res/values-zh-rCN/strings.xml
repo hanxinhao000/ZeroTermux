@@ -692,6 +692,8 @@
     <string name="clipboard_note">删除此记录</string>
     <string name="clipboard_empty">剪贴板没有使用内容</string>
     <string name="clipboard_empty_copy">复制内容不能为空噢</string>
+    <string name="clipboard_history_error">剪贴板历史操作失败，可重试或清空历史。</string>
+    <string name="clipboard_history_cleanup_pending">剪贴板历史已清空，旧配置稍后再清理。</string>
 
     <string name="tool_other">其他选项</string>
 
