@@ -120,6 +120,11 @@ android {
     }
 
     defaultConfig {
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments += ["room.schemaLocation": "$projectDir/schemas"]
+            }
+        }
         minSdkVersion project.properties.minSdkVersion.toInteger()
         targetSdkVersion project.properties.targetSdkVersion.toInteger()
         // ZeroTermux modify {@
@@ -316,6 +321,8 @@ dependencies {
     implementation files('libs/commons-codec-1.10-rep.jar')
     def room_version = "2.6.1"  // 使用稳定的版本
     implementation "androidx.room:room-runtime:$room_version"
+    // Room 2.6.1 的注解处理走 Java
+    annotationProcessor "androidx.room:room-compiler:$room_version"
     implementation "androidx.room:room-ktx:$room_version"  // Kotlin 扩展
     implementation "androidx.biometric:biometric-ktx:1.2.0-alpha05"
     // @}

@@ -8,7 +8,8 @@ import com.example.xh_lib.utils.LogUtils
 import com.example.xh_lib.utils.UUtils
 import com.google.gson.Gson
 import com.termux.R
-import com.termux.zerocore.bean.ClipboardBean
+import com.termux.zerocore.clipboard.ClipboardRepository
+import com.termux.zerocore.clipboard.ClipboardPreview
 import com.termux.zerocore.bean.CreateSystemBean
 import com.termux.zerocore.bean.MinLBean
 import com.termux.zerocore.bean.MinLBean.DataNum
@@ -28,7 +29,6 @@ object FileIOUtils {
     public const val COMMEND_KEY = "commi22"
     public const val COMMEND_DEF = "def"
 
-    public const val CLIP_BOARD_KEY = "ClipBoardKey"
     public const val TAG = "FileIOUtils"
 
     //环境
@@ -41,7 +41,7 @@ object FileIOUtils {
     }
     //ROM信息文件地址
     public const val MAIN_MENU_XML_PATH = "/ZtInfo/main_menu_path.xml"
-    /** AI 追加的左侧菜单分组（不影响程序菜单与 main_menu_path.xml）。 */
+    /** AI 追加的左侧菜单分组（不影响程序菜单与 main_menu_path.xml） */
     public const val AI_MENU_OVERLAY_PATH = "/ZtInfo/ai_menu_overlay.xml"
     public const val MAIN_MENU_EDIT_MENU_ICON_PATH = "/ZtInfo/edit_menu.png"
     public const val DATA_MESSAGE_PATH = "/ZtInfo/data.config"
@@ -72,72 +72,24 @@ object FileIOUtils {
     public fun getAdbShellFilePath(context: Context): String {
         return FileUrl.mainHomeUrl + "/termux-adb-shell.sh"
     }
-    public fun getClipBoardData() : List<ClipboardBean.Clipboard>? {
-        val data = SaveData.getData(CLIP_BOARD_KEY)
-        if (!isEmpty(data)) {
-            val mClipboardBean = Gson().fromJson(data, ClipboardBean::class.java)
-            return mClipboardBean.data.list
-        }
-        return null
-    }
+    // 历史列表走分页查询
+    fun getClipBoardData(before: Long?, callback: (Result<List<ClipboardPreview>>) -> Unit) =
+        ClipboardRepository.get(UUtils.getContext()).page(before, callback)
 
-    public fun clearClipBoardString(){
-        SaveData.saveData(CLIP_BOARD_KEY, "def")
-    }
-    public fun deleteClipBoardString(mClipboard: ClipboardBean.Clipboard) :Boolean {
-        val data = SaveData.getData(CLIP_BOARD_KEY)
-        try {
-            if (!isEmpty(data)) {
-                val mClipboardBeanTemp = Gson().fromJson(data, ClipboardBean::class.java)
-                val list = mClipboardBeanTemp.data.list
-                for (i in 0 until list.size) {
-                    if (list[i].index == mClipboard.index) {
-                        LogUtils.d(TAG, "deleteClipBoardString remove data :${list[i]}")
-                        list.removeAt(i)
-                        break
-                    }
-                }
-                val s = Gson().toJson(mClipboardBeanTemp)
-                SaveData.saveData(CLIP_BOARD_KEY, s)
-                return true
-            }
-        }catch (e:Exception) {
-            LogUtils.d(TAG, "deleteClipBoardString remove error :$e")
-        }
-        return false
-    }
+    // 要粘贴时才读完整内容
+    fun getClipBoardContent(id: Long, callback: (Result<String?>) -> Unit) =
+        ClipboardRepository.get(UUtils.getContext()).content(id, callback)
 
-    public fun setClipBoardString(value:String) {
-        val data = SaveData.getData(CLIP_BOARD_KEY)
-        if (isEmpty(data)) {
-            val clipboardBean = ClipboardBean()
-            val data = ClipboardBean.Data()
-            var list:ArrayList<ClipboardBean.Clipboard> = ArrayList()
-            val dataNum = ClipboardBean.Clipboard()
-            dataNum.name = value
-            dataNum.index = 0
-            list.add(dataNum)
-            data.list = list
-            clipboardBean.data = data
-            val s = Gson().toJson(clipboardBean)
-            SaveData.saveData(CLIP_BOARD_KEY, s)
-            LogUtils.d(TAG, "setClipBoardString ClipBoard is Empty,save data :$s")
-        } else {
-            try {
-                val mClipboardBean = Gson().fromJson(data, ClipboardBean::class.java)
-                val list = mClipboardBean.data.list
-                val dataNum = ClipboardBean.Clipboard()
-                dataNum.name = value
-                dataNum.index = list.size
-                list.add(0, dataNum)
-                val s = Gson().toJson(mClipboardBean)
-                SaveData.saveData(CLIP_BOARD_KEY, s)
-                LogUtils.d(TAG, "setClipBoardString ClipBoard save data :$s")
-            } catch (e:Exception) {
-                LogUtils.d(TAG, "data error:$e")
-            }
-        }
-    }
+    // 清空和删除都放到后台做
+    fun clearClipBoardString(callback: (Result<Boolean>) -> Unit) =
+        ClipboardRepository.get(UUtils.getContext()).clear(callback)
+
+    fun deleteClipBoardString(id: Long, callback: (Result<Int>) -> Unit) =
+        ClipboardRepository.get(UUtils.getContext()).delete(id, callback)
+
+    // 新复制只交给仓库排队保存
+    fun setClipBoardString(value: String) =
+        ClipboardRepository.get(UUtils.getContext()).capture(value)
 
     private fun isEmpty(text:String?) :Boolean{
         return text == null || text.isEmpty() || text == COMMEND_DEF
@@ -365,7 +317,7 @@ object FileIOUtils {
         return file.absolutePath
     }
 
-    /** 拼接 home 相对路径；child 以 / 开头时 File 会当作绝对路径，必须去掉前导 /。 */
+    /** 拼接 home 相对路径；child 以 / 开头时 File 会当作绝对路径，必须去掉前导 / */
     private fun homeFile(homePath: String, child: String): File {
         return File(homePath, child.trimStart('/'))
     }
@@ -379,7 +331,7 @@ object FileIOUtils {
         return dir
     }
 
-    /** 旧版 bug：File(home, "/ZtInfo/...") 会写到 /ZtInfo/ 而非 app home 下。 */
+    /** 旧版 bug：File(home, "/ZtInfo/...") 会写到 /ZtInfo/ 而非 app home 下 */
     private fun migrateLegacyMainMenuIfNeeded(homePath: String, target: File) {
         if (target.exists()) {
             return
