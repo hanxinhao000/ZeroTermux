@@ -1672,7 +1672,7 @@
     <string name="item_containers_dialog_no_need">Não precisa</string>
     <string name="item_containers_dialog_need">Precisa</string>
     <string name="item_containers_dialog_manual_exit">Saia do app manualmente</string>
-    <string name="item_containers_dialog_msg">Troca realizada com sucesso!\nReinicie o app para as alterações terem efeito\nPrecisa reiniciar?\nNa verdade, tocar em \"Precisa\" não adianta\nReinicie manualmente você mesmo\nVá ao Gerenciador de tarefas, geralmente toque no botão '□', depois deslize para fechar o app</string>
+    <string name="item_containers_dialog_msg">"Troca realizada com sucesso!\nReinicie o app para as alterações terem efeito\nPrecisa reiniciar?\nNa verdade, tocar em \"Precisa\" não adianta\nReinicie manualmente você mesmo\nVá ao Gerenciador de tarefas, geralmente toque no botão '□', depois deslize para fechar o app"</string>
     <string name="item_containers_dialog_read_failed">Falha na leitura!</string>
     <string name="item_containers_toast_ignoring_operations">Operação ignorada</string>
     <string name="item_containers_dialog_don_t_delete_it">Não excluir</string>
