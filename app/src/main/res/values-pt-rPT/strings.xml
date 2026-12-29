@@ -59,7 +59,7 @@
     <string name="title_select_url_none_found">Nenhuma URL encontrada no terminal.</string>
     <string name="msg_select_url_copied_to_clipboard">URL copiada para a área de transferência</string>
 
-    <string name="action_share_transcript">Compartilhar transcrição</string>
+    <string name="action_share_transcript">Partilhar transcrição</string>
     <string name="title_share_transcript">Transcrição do terminal</string>
     <string name="title_share_transcript_with">Enviar transcrição para:</string>
 
@@ -217,7 +217,7 @@
     <string name="开始备份">Iniciar backup</string>
     <string name="你没有SD卡权限">Não tem permissão para o cartão SD</string>
     <string name="选择您的备份方式">Escolha o método de backup</string>
-    <string name="默认备份">Backup padrão</string>
+    <string name="默认备份">Backup predefinido</string>
     <string name="强制备份">Backup forçado</string>
     <string name="没有找到目录">Nenhum diretório encontrado</string>
     <string name="这块直接输入回车即可">echo \"InPut Enter\" \n</string>
@@ -234,9 +234,9 @@
     <string name="秒后开始备份">O backup começa em alguns segundos</string>
     <string name="没有SD卡权限">Nenhum ficheiro recuperável!</string>
     <string name="恢复方式">Método de recuperação</string>
-    <string name="默认恢复">Recuperação padrão</string>
+    <string name="默认恢复">Recuperação predefinida</string>
     <string name="强制恢复">Recuperação forçada</string>
-    <string name="请输入系统名称">Digite o nome do sistema</string>
+    <string name="请输入系统名称">Introduza o nome do sistema</string>
     <string name="请稍等此过程禁止切屏">Aguarde; não troque de ecrã durante este processo</string>
     <string name="正在搜索多系统">A procurar múltiplos sistemas</string>
     <string name="危险">Perigo</string>
@@ -253,7 +253,7 @@
     <string name="恢复成功如果很短">Se a recuperação for rápida</string>
     <string name="你必须重启APP才能使用新的恢复系统">Tem de reiniciar a app para usar o novo sistema de recuperação</string>
     <string name="出现了一个错误">Ocorreu um erro</string>
-    <string name="确定开始">\nTem certeza de que deseja iniciar o backup do sistema atual?</string>
+    <string name="确定开始">\nTem a certeza de que deseja iniciar o backup do sistema atual?</string>
     <string name="提示">aviso</string>
     <string name="确定要恢复">Restaurar e criar um novo contentor?</string>
     <string name="海的QEMU">QEMU do mar</string>
@@ -269,8 +269,8 @@
     <string name="名称不能为空">O nome é obrigatório</string>
     <string name="命令不能为空">O comando não pode ficar vazio</string>
     <string name="添加成功">Adicionado com sucesso</string>
-    <string name="请输入命令名称">Digite o nome do comando</string>
-    <string name="请输入您要添加的命令">Digite o comando que deseja adicionar</string>
+    <string name="请输入命令名称">Introduza o nome do comando</string>
+    <string name="请输入您要添加的命令">Introduza o comando que deseja adicionar</string>
     <string name="自动回车">Enter automático</string>
     <string name="保存当前配置">Guardar a configuração atual</string>
     <string name="好的">Ok</string>
@@ -297,9 +297,9 @@
     <string name="会话">Sessão</string>
     <string name="自动命令">ajuda</string>
     <string name="搜索文件">Buscar ficheiro</string>
-    <string name="再次输入您要搜索的文件">Digite de novo o ficheiro que deseja buscar</string>
-    <string name="请输入您要查找的命令">Digite o comando que está a procurar</string>
-    <string name="恢复默认命令">Restaurar comandos padrão</string>
+    <string name="再次输入您要搜索的文件">Introduza de novo o ficheiro que deseja buscar</string>
+    <string name="请输入您要查找的命令">Introduza o comando que está a procurar</string>
+    <string name="恢复默认命令">Restaurar comandos predefinidos</string>
     <string name="自定义方案">Esquema personalizado</string>
     <string name="导入导出命令">Importar e exportar comandos</string>
     <string name="配置文件出错">Erro no ficheiro de configuração</string>
@@ -310,20 +310,20 @@
     <string name="保存成功">Guardado com sucesso</string>
     <string name="请选择一个配置文件">Selecione um perfil</string>
     <string name="当前目录下没有镜像文件">Não há ficheiro de imagem no diretório atual</string>
-    <string name="使用默认命令">Usar comandos padrão</string>
+    <string name="使用默认命令">Usar comandos predefinidos</string>
     <string name="当前目录下没有配置文件">Não há ficheiro de configuração no diretório atual</string>
     <string name="目录下有一个相同文件">Há um ficheiro igual no diretório</string>
     <string name="保存文件">guardar ficheiro</string>
-    <string name="请输入保存的文件名">Digite o nome do ficheiro a guardar</string>
+    <string name="请输入保存的文件名">Introduza o nome do ficheiro a guardar</string>
     <string name="安装短信读取工具">Ferramenta de SMS/Agenda</string>
     <string name="该操作有风险">Esta operação é arriscada. Seu telemóvel pode ser atacado e vazar seus SMS e agenda. Deseja continuar a instalação? (Pode desligar a permissão sensível de SMS quando não estiver usando)</string>
     <string name="您已安装工具">Já instalou a ferramenta, então não é preciso instalar de novo. Use o comando (SMS: smsread, agenda: readcontacts)</string>
     <string name="您当前未安装">Não tem a ferramenta instalada no momento</string>
     <string name="是否安装">Deseja instalar?</string>
-    <string name="安装完成">Instalação concluída; digite (SMS: smsread, agenda: readcontacts) para usar</string>
+    <string name="安装完成">Instalação concluída; introduza (SMS: smsread, agenda: readcontacts) para usar</string>
     <string name="您已安装工具1">Já instalou as ferramentas</string>
     <string name="您未安装该插件">A instalação do plugin vai começar. Deseja continuar?</string>
-    <string name="需要在您的手机">\n       É necessária a permissão de armazenamento interno!\n\n        Os seguintes diretórios precisam ser criados no seu telemóvel:\n\n        [Armazenamento interno/xinhao/data/] pacote de backup \n\n        [Armazenamento interno/xinhao/apk/] APK temporário \n\n        [Armazenamento interno/xinhao/windows/] diretório do qemu \n\n        [Armazenamento interno/xinhao/command/] diretório de comandos \n\n        [Armazenamento interno/xinhao/font/] diretório de fontes \n\n        [Armazenamento interno/xinhao/iso/] diretório de imagens \n\n        [Armazenamento interno/xinhao/mysql/] ficheiros temporários do MySQL \n\n        [Armazenamento interno/xinhao/online_system/] pacote offline do termux \n\n        [Armazenamento interno/xinhao/qemu/] diretório do qemu \n\n        [Armazenamento interno/xinhao/server/] diretório do servidor \n\n        [Armazenamento interno/xinhao/share/] diretório de compartilhamento \n\n        [Armazenamento interno/xinhao/web_config/] diretório temporário da web \n\n\n    </string>
+    <string name="需要在您的手机">\n       É necessária a permissão de armazenamento interno!\n\n        Os seguintes diretórios precisam ser criados no seu telemóvel:\n\n        [Armazenamento interno/xinhao/data/] pacote de backup \n\n        [Armazenamento interno/xinhao/apk/] APK temporário \n\n        [Armazenamento interno/xinhao/windows/] diretório do qemu \n\n        [Armazenamento interno/xinhao/command/] diretório de comandos \n\n        [Armazenamento interno/xinhao/font/] diretório de fontes \n\n        [Armazenamento interno/xinhao/iso/] diretório de imagens \n\n        [Armazenamento interno/xinhao/mysql/] ficheiros temporários do MySQL \n\n        [Armazenamento interno/xinhao/online_system/] pacote offline do termux \n\n        [Armazenamento interno/xinhao/qemu/] diretório do qemu \n\n        [Armazenamento interno/xinhao/server/] diretório do servidor \n\n        [Armazenamento interno/xinhao/share/] diretório de partilhamento \n\n        [Armazenamento interno/xinhao/web_config/] diretório temporário da web \n\n\n    </string>
     <string name="版本">Versão</string>
     <string name="会话窗口在右侧">Dica: as sessões ficam à direita.\nToque duas vezes no terminal para ver os atalhos.\nApenas para fins de aprendizado.</string>
     <string name="开源地址">GitHub</string>
@@ -340,7 +340,7 @@
     <string name="字体选择">Seleção de fonte</string>
     <string name="您一切选择的字体来源于互联网">Todas as fontes escolhidas vêm da internet</string>
     <string name="没有在内部存储">Nenhum ficheiro de fonte encontrado em [armazenamento interno/xinhao/font]</string>
-    <string name="Utermux默认字体">Fonte padrão do ZeroTermux</string>
+    <string name="Utermux默认字体">Fonte predefinida do ZeroTermux</string>
     <string name="Utermux中文字体">Fonte em inglês do ZeroTermux</string>
     <string name="创建文件错误">Erro ao criar o ficheiro</string>
     <string name="字体设置成功">Fonte definida com sucesso</string>
@@ -350,7 +350,7 @@
     <string name="未连接">não ligado</string>
     <string name="公共仓库">Repositório</string>
     <string name="正在连接到自定义服务器">A ligar ao servidor personalizado</string>
-    <string name="请输入自定义服务器IP">Digite o IP do servidor personalizado</string>
+    <string name="请输入自定义服务器IP">Introduza o IP do servidor personalizado</string>
     <string name="默认地址">http://10.242.164.19</string>
     <string name="无法连接到自定义服务器">Não foi possível ligar ao servidor personalizado!</string>
     <string name="连接">ligação</string>
@@ -371,14 +371,14 @@
     <string name="自定VNC">VNC personalizado</string>
     <string name="高级VNC">VNC avançado</string>
     <string name="请下载插件">Transfira o plugin</string>
-    <string name="请输入地址">Digite o endereço</string>
-    <string name="请输入端口">Digite a porta</string>
-    <string name="请输入密码">Digite a palavra-passe</string>
+    <string name="请输入地址">Introduza o endereço</string>
+    <string name="请输入端口">Introduza a porta</string>
+    <string name="请输入密码">Introduza a palavra-passe</string>
     <string name="连接到自定VNC">Ligar ao VNC personalizado</string>
     <string name="协议">protocolo</string>
 
 
-    <string name="许可证">Avisos legais:\n\n\n\n\n\n       O ZeroTermux é um software sem fins lucrativos desenvolvido com base no Termux\n\nParte dos direitos autorais pertence ao ZeroTermux\n\nSem responsabilidade por quaisquer questões e riscos jurídicos, e sem fins comerciais\n\n\n\n        Não use para fins ilegais!\n\n        Respeite a lei e seja um bom cidadão,\n\n        A intenção original do ZeroTermux é permitir que entre no mundo do Linux mais rápido, contribua com um espírito para a construção da sociedade no futuro e dê a sua contribuição\n\n        Depois de um certo nível de uso, recomendamos fortemente que migre para o Termux oficial [comece a usá-lo após dominar o básico] (recomendado),\n\n        Afinal, o ZT pode te ajudar por um tempo, mas não a vida toda!\n\n       Observação: [a função de eliminação pode esvaziar seu cartão SD] na função [Trocar sistema]\n\n        Desligue a autorização do cartão SD para executar a função [Eliminar]\n\n        Se a sua operação (não se limitando à [Função Eliminar] de [Trocar sistema]; aqui vale para todas as funções do ZeroTermux) afetar o seu cartão SD, que inclui:\n\n        Fotos\n\n        Vídeos\n\n        Áudios\n\n        bem como todos os demais dados, o utilizador pessoal do ZeroTermux (ZT)) é o responsável\n\n       A fonte de transferência do repositório público é incontrolável e não está sob o controle do ZeroTermux. Tudo vem de um repositório de terceiros. O ZeroTermux e o autor não se responsabilizam por nada vindo do repositório de terceiros!\n\n        Se o repositório de terceiros tiver quaisquer atividades/documentos ilegais, o autor que fornece o repositório de terceiros arca com toda a responsabilidade legal! O ZeroTermux e o autor não assumem nenhuma responsabilidade legal/de outra natureza!\n\n        Licença:\n\n        Todas as funções do ZeroTermux só podem ser usadas para aprendizado e intercâmbio pessoal, não para uso comercial nem ilegal!\n\n        1. Este software (ZeroTermux) é um software de código aberto; pode distribuir, copiar e alterar livremente, mas siga o acordo GPL!\n\n        2. O software segue o acordo GPL (http://www.opensource.org/licenses/gpl-2.0.php)\n\n        3. Todas as funções deste software (ZeroTermux) são para aprendizado e intercâmbio; não use comercialmente. Operações acidentais, intencionais ou não intencionais do utilizador (quem usa o ZeroTermux) são de responsabilidade do próprio utilizador!\n\n        4. Este software (ZeroTermux) é para aprendizado e intercâmbio gratuitos, conforme a primeira regra. Os ícones e fontes usados no software vêm todos da internet.\n\n         4.1. A fonte é a padrão do Android. Se usar outras fontes, o utilizador (quem usa o ZeroTermux) assume todos os riscos e responsabilidades legais.\n\n         4.2. Os ícones são da biblioteca pública Alibaba ICO. O princípio de uso dos ícones é aprendizado e intercâmbio, não uso comercial. Havendo qualquer violação, serão removidos imediatamente.\n\n        5. Os pacotes de recuperação, pacotes de dados, ficheiros zip etc. usados neste software (ZeroTermux) têm riscos. Todos vêm da internet. Use a seu critério. Caso cause alguma perda irreparável, o utilizador assume o risco.\n\n        6. O ZeroTermux não controla o conteúdo de todos os pacotes de recuperação, de dados, de módulo e zip. Se houver qualquer violação no pacote, o autor deste software não assume responsabilidade; o criador do pacote de recuperação, de dados e zip assume a responsabilidade (declaração legal da função de backup tar.gz).\n\n        7. Agradecemos a todos os autores das funções aplicadas a este projeto.\n\n        8. O uso do ZeroTermux pode danificar seu equipamento direta ou indiretamente. Havendo qualquer perda irreparável, o utilizador assume a responsabilidade pelo software e pelo autor.\n\n\n    </string>
+    <string name="许可证">Avisos legais:\n\n\n\n\n\n       O ZeroTermux é um software sem fins lucrativos desenvolvido com base no Termux\n\nParte dos direitos de autor pertence ao ZeroTermux\n\nSem responsabilidade por quaisquer questões e riscos jurídicos, e sem fins comerciais\n\n\n\n        Não use para fins ilegais!\n\n        Respeite a lei e seja um bom cidadão,\n\n        A intenção original do ZeroTermux é permitir que entre no mundo do Linux mais rápido, contribua com um espírito para a construção da sociedade no futuro e dê a sua contribuição\n\n        Depois de um certo nível de uso, recomendamos fortemente que migre para o Termux oficial [comece a usá-lo após dominar o básico] (recomendado),\n\n        Afinal, o ZT pode te ajudar por um tempo, mas não a vida toda!\n\n       Observação: [a função de eliminação pode esvaziar seu cartão SD] na função [Trocar sistema]\n\n        Desligue a autorização do cartão SD para executar a função [Eliminar]\n\n        Se a sua operação (não se limitando à [Função Eliminar] de [Trocar sistema]; aqui vale para todas as funções do ZeroTermux) afetar o seu cartão SD, que inclui:\n\n        Fotos\n\n        Vídeos\n\n        Áudios\n\n        bem como todos os demais dados, o utilizador pessoal do ZeroTermux (ZT)) é o responsável\n\n       A fonte de transferência do repositório público é incontrolável e não está sob o controlo do ZeroTermux. Tudo vem de um repositório de terceiros. O ZeroTermux e o autor não se responsabilizam por nada vindo do repositório de terceiros!\n\n        Se o repositório de terceiros tiver quaisquer atividades/documentos ilegais, o autor que fornece o repositório de terceiros arca com toda a responsabilidade legal! O ZeroTermux e o autor não assumem nenhuma responsabilidade legal/de outra natureza!\n\n        Licença:\n\n        Todas as funções do ZeroTermux só podem ser usadas para aprendizado e intercâmbio pessoal, não para uso comercial nem ilegal!\n\n        1. Este software (ZeroTermux) é um software de código aberto; pode distribuir, copiar e alterar livremente, mas siga o acordo GPL!\n\n        2. O software segue o acordo GPL (http://www.opensource.org/licenses/gpl-2.0.php)\n\n        3. Todas as funções deste software (ZeroTermux) são para aprendizado e intercâmbio; não use comercialmente. Operações acidentais, intencionais ou não intencionais do utilizador (quem usa o ZeroTermux) são de responsabilidade do próprio utilizador!\n\n        4. Este software (ZeroTermux) é para aprendizado e intercâmbio gratuitos, conforme a primeira regra. Os ícones e fontes usados no software vêm todos da internet.\n\n         4.1. A fonte é a predefinida do Android. Se usar outras fontes, o utilizador (quem usa o ZeroTermux) assume todos os riscos e responsabilidades legais.\n\n         4.2. Os ícones são da biblioteca pública Alibaba ICO. O princípio de uso dos ícones é aprendizado e intercâmbio, não uso comercial. Havendo qualquer violação, serão removidos imediatamente.\n\n        5. Os pacotes de recuperação, pacotes de dados, ficheiros zip etc. usados neste software (ZeroTermux) têm riscos. Todos vêm da internet. Use a seu critério. Caso cause alguma perda irreparável, o utilizador assume o risco.\n\n        6. O ZeroTermux não controla o conteúdo de todos os pacotes de recuperação, de dados, de módulo e zip. Se houver qualquer violação no pacote, o autor deste software não assume responsabilidade; o criador do pacote de recuperação, de dados e zip assume a responsabilidade (declaração legal da função de backup tar.gz).\n\n        7. Agradecemos a todos os autores das funções aplicadas a este projeto.\n\n        8. O uso do ZeroTermux pode danificar seu equipamento direta ou indiretamente. Havendo qualquer perda irreparável, o utilizador assume a responsabilidade pelo software e pelo autor.\n\n\n    </string>
     <string name="不同意">discordo</string>
     <string name="同意">concordo</string>
     <string name="请认真阅读许可协议">Leia com atenção o contrato de licença e a divisão de responsabilidades</string>
@@ -417,7 +417,7 @@
     <string name="访问地址">endereço</string>
     <string name="原作者地址">Endereço do autor original</string>
     <string name="项目地址">endereço do projeto</string>
-    <string name="所选的端口号范围超出65535最大值">O número da porta selecionado excede o máximo de 65535; alterado para a porta padrão 7766</string>
+    <string name="所选的端口号范围超出65535最大值">O número da porta selecionado excede o máximo de 65535; alterado para a porta predefinida 7766</string>
     <string name="开启成功">Serviço iniciado com sucesso!</string>
 
 
@@ -445,7 +445,7 @@
     <string name="显示环境开">[instalado]</string>
     <string name="显示环境关">[Não instalado]</string>
     <string name="ROOT运行">Executar como ROOT</string>
-    <string name="ROOT运行1">Digite tsu no Termux</string>
+    <string name="ROOT运行1">Introduza tsu no Termux</string>
     <string name="帮我安装">Instalar para mim</string>
     <string name="快捷运行">Execução rápida</string>
     <string name="警告测dsfsdf">Aviso: se aparecer [system call bad], execute [termux-chroot] no terminal e entre novamente!</string>
@@ -463,12 +463,12 @@
     <string name="打开操作镜像">Abrir imagem de operação</string>
     <string name="清空操作镜像">Limpar imagem de operação</string>
     <string name="请显示QEMU命令">Mostrar os comandos do QEMU</string>
-    <string name="请输入QEMU命令">Digite o comando do QEMU</string>
+    <string name="请输入QEMU命令">Introduza o comando do QEMU</string>
     <string name="清空命令行">Limpar a linha de comando</string>
     <string name="QEMU执行并打开显示器">QEMU executa e liga o monitor</string>
     <string name="QEMU执行">Execução do QEMU</string>
-    <string name="填充默认命令">Preencher comandos padrão</string>
-    <string name="提示dsfsdfmmm">\n       Pode afetar o desempenho ou impedir a entrada no sistema!!\n\n        Se estiver lento, remova:\n\n        -drive file=fat:rw:/home/storage/shared/xinhao/share\n\n        Coloque os ficheiros de troca com a máquina virtual no diretório [armazenamento interno/xinhao/share]\n\n        Para copiar novos ficheiros, reinicie a máquina virtual para vê-los!!\n\n        Dica: se precisar compartilhar ficheiros (de troca com a máquina virtual), isso já foi adicionado por padrão\n\n        Adicione antes de -vnc:\n\n        -drive file=fat:rw:/sdcard/xinhao/share\n\n        Mantenha premido o comando para copiá-lo\n    </string>
+    <string name="填充默认命令">Preencher comandos predefinidos</string>
+    <string name="提示dsfsdfmmm">\n       Pode afetar o desempenho ou impedir a entrada no sistema!!\n\n        Se estiver lento, remova:\n\n        -drive file=fat:rw:/home/storage/shared/xinhao/share\n\n        Coloque os ficheiros de troca com a máquina virtual no diretório [armazenamento interno/xinhao/share]\n\n        Para copiar novos ficheiros, reinicie a máquina virtual para vê-los!!\n\n        Dica: se precisar partilhar ficheiros (de troca com a máquina virtual), isso já foi adicionado por predefinição\n\n        Adicione antes de -vnc:\n\n        -drive file=fat:rw:/sdcard/xinhao/share\n\n        Mantenha premido o comando para copiá-lo\n    </string>
     <string name="正在疏通所需要的环境">A preparar o ambiente necessário</string>
     <string name="请输入回车键继续">Prima Enter para continuar</string>
     <string name="请选择一个镜像">Selecione uma imagem</string>
@@ -495,7 +495,7 @@
     <string name="Zero">Simulação Zero/UTermux</string>
     <string name="一键启动">início com um toque</string>
 
-    <string name="确定重置所有任务">\nTem certeza de que deseja repor e eliminar todas as tarefas?\nSe o status das transferências estiver desorganizado/incorreto, aplique esta configuração\nObservação: os já transferidos não serão eliminados\nOs que estão a transferir serão eliminados</string>
+    <string name="确定重置所有任务">\nTem a certeza de que deseja repor e eliminar todas as tarefas?\nSe o estado das transferências estiver desorganizado/incorreto, aplique esta configuração\nObservação: os já transferidos não serão eliminados\nOs que estão a transferir serão eliminados</string>
     <string name="重置成功">\nRedefinido com sucesso</string>
 
     <!-- Terminal View Preferences -->
@@ -529,7 +529,7 @@
 
     <string name="无权限读取">Sem permissão de leitura</string>
     <string name="请等待">Aguarde</string>
-    <string name="远程控制下请先安装vim">No controle remoto, instale o vim primeiro; caso contrário, o programa não criará os ficheiros sms.txt e phone.txt</string>
+    <string name="远程控制下请先安装vim">No controlo remoto, instale o vim primeiro; caso contrário, o programa não criará os ficheiros sms.txt e phone.txt</string>
     <string name="网络访问linux目录">Ficheiros de rede</string>
     <string name="filebrowser已运行">O filebrowser está em execução, porta 19951, utilizador: admin, palavra-passe: admin</string>
     <string name="WinXp">Windows Xp</string>
@@ -655,7 +655,7 @@
 
     <string name="ftp_title">explicação</string>
 
-    <string name="ftp_msg">O núcleo foi aprimorado com base no apache, e o diretório padrão é o diretório do Linux\nEsta é a versão 2.0, que corrige o problema anormal de ligação FTP e substitui o núcleo para garantir a estabilidade desta função!</string>
+    <string name="ftp_msg">O núcleo foi aprimorado com base no apache, e o diretório predefinido é o diretório do Linux\nEsta é a versão 2.0, que corrige o problema anormal de ligação FTP e substitui o núcleo para garantir a estabilidade desta função!</string>
 
     <string name="ftp_error">O ficheiro não foi carregado ou não pôde ser lido; abra-o após o carregamento ou tente de novo</string>
 
@@ -667,7 +667,7 @@
 
     <string name="back_message">Escolha o formato de backup a seguir; geralmente recomendamos o formato \"tar.gz\"</string>
 
-    <string name="storage_error">O diretório \"~/storage\" foi perdido durante a operação; crie manualmente com termux-setup-storage ou reabra o \"Gestão de contentores\" para que o programa o crie automaticamente</string>
+    <string name="storage_error">O diretório \"~/storage\" foi perdido durante a operação; crie manualmente com termux-setup-storage ou reabra a \"Gestão de contentores\" para que o programa o crie automaticamente</string>
 
     <string name="backup_success">Backup concluído; o ficheiro de backup está em ->armazenamento interno/xinhao/data/|diretório</string>
 
@@ -681,7 +681,7 @@
     <string name="data_file_path">Caminho dos dados:</string>
     <string name="file_delete_msg">Tem a certeza de que deseja eliminar permanentemente este ficheiro de dados? Não há como restaurá-lo após a eliminação.</string>
     <string name="file_delete_fail">Não foi possível eliminar este ficheiro; elimine-o manualmente no armazenamento interno!</string>
-    <string name="file_sd_msg">O programa precisa criar um link simbólico do cartão de memória e solicitar a permissão do cartão SD. Se recusar, não poderá usar nada do gestão de contentores!</string>
+    <string name="file_sd_msg">O programa precisa criar um link simbólico do cartão de memória e solicitar a permissão do cartão SD. Se recusar, não poderá usar nada da gestão de contentores!</string>
     <string name="file_sd_fail">permissão do cartão de memória negada; este módulo não pode funcionar, saindo. . .</string>
     <string name="file_sd_success">Permissões obtidas com sucesso</string>
     <string name="system_create_container">Criar um contentor de sistema recuperado</string>
@@ -696,7 +696,7 @@
     <string name="my_commonly_used_soft_links">Meus atalhos</string>
     <string name="my_commonly_used_soft_links_path">Informe o diretório a vincular</string>
     <string name="my_commonly_used_soft_links_repeat"> o diretório informado não existe!</string>
-    <string name="action_share_selected_text">Compartilhar o texto selecionado</string>
+    <string name="action_share_selected_text">Partilhar o texto selecionado</string>
     <string name="data_message">Mensagem dos dados:</string>
     <string name="create_data_message">Informações dos dados</string>
     <string name="data_message_hint">Crie as informações do seu pacote e forneça instruções de uso. Após configurar, as informações do pacote aparecerão na barra lateral esquerda. Pode usar a sintaxe Markdown.</string>
@@ -720,13 +720,13 @@
     <string name="install_module_msg6">Erro no script de instalação; não foi possível encontrar os 3 parâmetros [ficheiro de destino] [local de destino] [permissão]</string>
     <string name="install_module_msg7">O ficheiro de destino existe! Opção de sobrescrevê-lo</string>
     <string name="install_module_msg8">O ficheiro de destino existe! Erro ao sobrescrevê-lo</string>
-    <string name="install_module_msg9">Erro na definição de permissão; definido o padrão 0700</string>
+    <string name="install_module_msg9">Erro na definição de permissão; definido o valor predefinido 0700</string>
     <string name="install_module_msg10">A instalação do módulo foi concluída! Algumas funções precisam de reinício para ter efeito</string>
     <string name="install_module_msg11">Se a permissão for detetada como vazia, a definição de permissão do ficheiro será ignorada</string>
-    <string name="install_def_bash">Inicialização padrão</string>
-    <string name="install_def_bash_msg_ok">O ficheiro de inicialização padrão foi restaurado com sucesso</string>
-    <string name="install_def_bash_msg_error">erro ao restaurar o ficheiro de inicialização padrão!!</string>
-    <string name="install_def_bash_is_writer">Tem a certeza de que deseja reverter para o script de inicialização padrão do sistema (bash.bashrc)? A ação não pode ser desfeita!</string>
+    <string name="install_def_bash">Inicialização predefinida</string>
+    <string name="install_def_bash_msg_ok">O ficheiro de inicialização predefinido foi restaurado com sucesso</string>
+    <string name="install_def_bash_msg_error">erro ao restaurar o ficheiro de inicialização predefinido!!</string>
+    <string name="install_def_bash_is_writer">Tem a certeza de que deseja reverter para o script de inicialização predefinido do sistema (bash.bashrc)? A ação não pode ser desfeita!</string>
     <string name="install_module_switch">Tem a certeza de que deseja instalar este pacote de módulo?</string>
     <string name="install_module_clear_tempmodule">Ocorreu uma exceção ao esvaziar a pasta temporária; elimine manualmente a pasta ~/tempmodule!</string>
     <string name="edit_save">Guardar</string>
@@ -787,7 +787,7 @@
     <string name="editor_sidebar_project_dir_invalid">Diretório atual indisponível</string>
     <string name="editor_sidebar_search">Buscar</string>
     <string name="editor_sidebar_search_hint">Buscar no ficheiro atual</string>
-    <string name="editor_sidebar_search_empty">Digite palavras-chave para buscar no ficheiro atual</string>
+    <string name="editor_sidebar_search_empty">Introduza palavras-chave para buscar no ficheiro atual</string>
     <string name="editor_sidebar_no_result">Nenhum resultado</string>
     <string name="editor_sidebar_result_count">%1$d resultados</string>
     <string name="editor_sidebar_result_count_limited">A mostrar os primeiros %1$d resultados</string>
@@ -803,7 +803,7 @@
     <string name="editor_sidebar_create_exists">Já existe: %1$s</string>
     <string name="editor_sidebar_create_failed">Falha ao criar</string>
     <!-- %1$s = date (yyyy-MM-dd), %2$s = class name -->
-    <string name="editor_sidebar_java_file_template">/**\nArquivo Java criado manualmente\nCriado: %1$s\n**/\nclass %2$s {\n}\n</string>
+    <string name="editor_sidebar_java_file_template">/**\nFicheiro Java criado manualmente\nCriado: %1$s\n**/\nclass %2$s {\n}\n</string>
     <string name="editor_sidebar_copy">Copiar</string>
     <string name="editor_sidebar_cut">Recortar</string>
     <string name="editor_sidebar_paste">Colar</string>
@@ -824,7 +824,7 @@
     <string name="editor_markdown_edit_mode">Editar Markdown</string>
     <string name="editor_symbol_customize">Personalizar teclas extras</string>
     <string name="editor_symbol_customize_title">Personalizar teclas extras</string>
-    <string name="editor_symbol_customize_hint">Digite um array JSON, por exemplo [\"{\", {\"display\":\"Tab\",\"insert\":\"\\t\"}]</string>
+    <string name="editor_symbol_customize_hint">Introduza um array JSON, por exemplo [\"{\", {\"display\":\"Tab\",\"insert\":\"\\t\"}]</string>
     <string name="editor_symbol_customize_summary">Personalize as teclas extras com um array JSON. Strings se inserem a si mesmas; objetos aceitam os campos display/insert.</string>
     <string name="editor_symbol_customize_save">Guardar</string>
     <string name="editor_symbol_customize_reset">Repor</string>
@@ -833,7 +833,7 @@
     <string name="editor_settings_tab_size">Tamanho do tab</string>
     <string name="editor_settings_theme">Tema do editor</string>
     <string name="editor_settings_font">Ficheiro de fonte personalizada</string>
-    <string name="editor_settings_font_hint">Deixe vazio para o padrão, ou informe o caminho de um ficheiro de fonte</string>
+    <string name="editor_settings_font_hint">Deixe vazio para a predefinição, ou informe o caminho de um ficheiro de fonte</string>
     <string name="editor_settings_font_select">Selecionar ficheiro de fonte</string>
     <string name="editor_settings_font_invalid">O ficheiro de fonte é inválido ou ilegível</string>
     <string name="editor_settings_font_picker_error">Não foi possível abrir o seletor de ficheiros de fonte</string>
@@ -912,8 +912,8 @@
     <string name="open_ttyd_http">Terminal de rede (ttyd)</string>
     <string name="open_file_http">Ficheiros de rede</string>
 
-    <string name="adb_command">Digite o código de pareamento</string>
-    <string name="adb_tool">Digite o número da porta</string>
+    <string name="adb_command">Introduza o código de emparelhamento</string>
+    <string name="adb_tool">Introduza o número da porta</string>
     <string name="input_content_cannot_be_empty">o conteúdo não pode ficar vazio</string>
 
 
@@ -922,7 +922,7 @@
     <string name="notification_ftp_start_error_title">Falha ao iniciar o serviço FTP</string>
     <string name="notification_ftp_start_errer_message">Não foi possível iniciar o serviço FTP; verifique a rede, as permissões e o modo de operação</string>
     <string name="item_charset_gbk">GBK (Chinês simplificado)</string>
-    <string name="item_charset_utf">UTF-8 (padrão)</string>
+    <string name="item_charset_utf">UTF-8 (predefinição)</string>
     <string name="permission_write_external">Autorize as permissões de leitura e gravação no armazenamento</string>
     <string name="snackbar_action_goto">ir para as definições</string>
     <string name="attention_ftp_is_running">Tem de fechar o serviço FTP antes de modificar as definições</string>
@@ -947,7 +947,7 @@
     <string name="appswitch_button">=</string>
     <string name="home_button">o</string>
     <string name="back_button">v</string>
-    <string name="switch0">Sem controle  (marque se o controle do dispositivo remoto não for necessário)</string>
+    <string name="switch0">Sem controlo  (marque se o controlo do dispositivo remoto não for necessário)</string>
     <string name="switch1">Barra de navegação  (marque se o dispositivo remoto não tiver barra de navegação no ecrã)</string>
     <string name="press_again">Prima novamente para sair</string>
     <string name="label_server_title">Servidor de rótulos (Beta)</string>
@@ -990,8 +990,8 @@
     <string name="install_termux_software">Instalar/restaurar o software oficial do Termux</string>
     <string name="install_termux_software_note">Use o Termux nativo, API, X11 etc. com a mesma assinatura do ZT instalado</string>
     <string name="zt_download_service">Servidor de transferência do ZT</string>
-    <string name="zt_download_service_note">A porta padrão é: 19956</string>
-    <string name="zt_download_service_note1">Atenção! Esta função não é protegida por conta e palavra-passe e permite transferência por padrão. Tenha cuidado com o vazamento de privacidade pessoal ao ativá-la!</string>
+    <string name="zt_download_service_note">A porta predefinida é: 19956</string>
+    <string name="zt_download_service_note1">Atenção! Esta função não é protegida por conta e palavra-passe e permite transferência por predefinição. Tenha cuidado com o vazamento de privacidade pessoal ao ativá-la!</string>
     <string name="zt_sidebar_closes_automatically">A barra lateral fecha automaticamente</string>
     <string name="zt_sidebar_closes_automatically_note">Ao abrir o método de entrada, a barra lateral (esquerda, direita) fecha automaticamente</string>
     <string name="zt_landscaping_settings">Toque em \"Definições de personalização\" para fechar a coluna esquerda</string>
@@ -1027,7 +1027,7 @@
     <string name="zt_nav_page_zero_termux_settings">Definições de recursos do ZeroTermux</string>
     <string name="zt_nav_page_left_menu_settings">Definições do menu esquerdo</string>
     <string name="zt_nav_page_menu_settings">Definições do menu</string>
-    <string name="zt_nav_page_zt_developer_options">Opções de desenvolvedor</string>
+    <string name="zt_nav_page_zt_developer_options">Opções de programador</string>
     <string name="zt_nav_page_menu_update_source">Fonte de atualização do menu</string>
     <string name="zt_nav_page_ai_settings">Definições de IA</string>
     <string name="zt_nav_page_agent_ai_settings">Definições do agente de IA</string>
@@ -1042,7 +1042,7 @@
     <string name="zt_nav_page_timer">Tarefas agendadas</string>
     <string name="zt_nav_page_container_settings">Definições do contentor</string>
     <string name="zt_nav_page_workstation_settings">Estação de trabalho do ZT</string>
-    <string name="zt_nav_page_developer">Opções de desenvolvedor</string>
+    <string name="zt_nav_page_developer">Opções de programador</string>
     <string name="zt_nav_page_guide">Assistente de inicialização (acordo)</string>
     <string name="zt_nav_page_guide_usage">Assistente de inicialização (hábitos de uso)</string>
     <string name="zt_nav_page_save_path">Assistente de inicialização (criar pasta)</string>
@@ -1055,7 +1055,7 @@
     <string name="zt_nav_page_help">Ajuda</string>
     <string name="zt_nav_page_zt_command_socket">Depuração de comandos do ZT</string>
     <string name="zt_nav_page_editor">Editor de texto</string>
-    <string name="zt_agent_ai_locale_reply_prompt">IMPORTANTE: Responda sempre no mesmo idioma do utilizador. O JSON das ferramentas é apenas para status; resuma os resultados no idioma do utilizador e não copie textos da interface literalmente quando o utilizador falar inglês.</string>
+    <string name="zt_agent_ai_locale_reply_prompt">IMPORTANTE: Responda sempre no mesmo idioma do utilizador. O JSON das ferramentas é apenas para estado; resuma os resultados no idioma do utilizador e não copie textos da interface literalmente quando o utilizador falar inglês.</string>
 
     <string name="zt_ai_agent_panel_title">Ativar o novo painel de agente</string>
     <string name="zt_ai_agent_panel_summary">Desperte o painel direito como um agente de IA; ele pode ler/controlar o terminal e enviar comandos</string>
@@ -1101,7 +1101,7 @@
         <item>1024000</item>
     </integer-array>
 
-    <string name="copy_uri_error">Erro de duplicação de URI; aguarde o desenvolvedor corrigir...</string>
+    <string name="copy_uri_error">Erro de duplicação de URI; aguarde o programador corrigir...</string>
 
     <string name="zt_timer">Timer</string>
     <string name="zt_timer_settings">Definições de tarefas agendadas (BATE)</string>
@@ -1119,14 +1119,14 @@
     <string name="zt_timer_message">A unidade personalizada é em segundos\n1 minuto = 60 segundos\n1 hora = 60 minutos * 60 segundos = 3600 segundos \n1 dia = 24 horas * 60 minutos * 60 segundos = 86400 segundos</string>
 
     <string name="zt_timer_log">Diretório de logs</string>
-    <string name="zt_timer_log_sum">O diretório do LOG é:\n~/.timerdir/log/. Verifique o status de operação do LOG aqui.</string>
+    <string name="zt_timer_log_sum">O diretório do LOG é:\n~/.timerdir/log/. Verifique o estado de operação do LOG aqui.</string>
     <string name="zt_timer_edit">diretório de scripts</string>
     <string name="zt_timer_edit_sum">Modifique manualmente o diretório do Termux:\nAmbiente ZT: ~/.timerdir/termux_timer.sh\nAmbiente SHELL: ~/.timerdir/shell_timer.sh\nAtenção! Aviso! Observação\nNão conceda permissão ROOT à app no ambiente ZeroTermux, senão ele não funcionará!</string>
 
     <string name="zt_timer_environment">Ambiente de operação atual</string>
     <string name="zt_timer_environment_sum">O ambiente de operação atual é:</string>
     <string name="zt_timer_other_title_dialog">Tempo personalizado (segundos)</string>
-    <string name="zt_timer_other_input_numer_dialog">Digite um número, ou um número maior que o valor máximo de long (unidade em segundos)</string>
+    <string name="zt_timer_other_input_numer_dialog">Introduza um número, ou um número maior que o valor máximo de long (unidade em segundos)</string>
     <string name="zt_timer_notification_timer_title">(ZT) A tarefa agendada está em execução</string>
     <string name="zt_timer_notification_timer_sum">Intervalo agendado atual:</string>
     <string name="zt_timer_notification_timer_cunt">Contagem de execuções atual:</string>
@@ -1185,7 +1185,7 @@
     <!-- Error Messages -->
     <string name="x11_internal_passage_install_error">Falha na instalação do ficheiro do canal interno. Defina manualmente as permissões (caminho: /usr/libexec/termux-x11/loader.apk) como 444\nou reinstale o componente.</string>
     <string name="x11_error">Ambiente base não detetado. Configure em \"Ambiente X11\" no painel de navegação esquerdo.</string>
-    <string name="x11_error_set_env">Falha na configuração do ambiente. Canal interno ativado à força! Se este erro persistir, contate o desenvolvedor.</string>
+    <string name="x11_error_set_env">Falha na configuração do ambiente. Canal interno ativado à força! Se este erro persistir, contacte o programador.</string>
 
     <!-- Installation Logs -->
     <string name="x11_environment_msg">Log de instalação:</string>
@@ -1198,7 +1198,7 @@
     <!-- Environment Repair -->
     <string name="x11_so_install">Corrigir ambiente</string>
     <string name="x11_so_install_ok">Correção bem-sucedida. Reinicie o termux-x11.</string>
-    <string name="x11_so_install_not">Status do ambiente normal. Não é preciso corrigir.</string>
+    <string name="x11_so_install_not">Estado do ambiente normal. Não é preciso corrigir.</string>
     <string name="x11_so_install_error">Falha na correção. Veja os logs detalhados em \"Navegação esquerda → Definições do X11 → Trocar canal\"</string>
 
     <string name="x11_install_apk">Instalar X11</string>
@@ -1227,30 +1227,30 @@
     <string name="content_ssh_generate">Gerar</string>
     <string name="content_ssh_import">Importar</string>
     <string name="content_ssh_copy_public_key">Copiar chave pública</string>
-    <string name="content_ssh_alias_summary">Preencha primeiro um apelido. O ficheiro de chave será nomeado com o apelido.</string>
+    <string name="content_ssh_alias_summary">Preencha primeiro um nome. O ficheiro de chave será nomeado com o nome.</string>
     <string name="content_ssh_generate_key">Gerar par de chaves</string>
     <string name="content_ssh_rsa">Um novo par de chaves RSA será gerado:\n~/.ssh/%s.key\n\nSe o ficheiro já existir, será sobrescrito.</string>
     <string name="content_ssh_generate_keying">A gerar a chave em segundo plano...</string>
-    <string name="content_ssh_please_fill_alias_first">Preencha primeiro um apelido</string>
+    <string name="content_ssh_please_fill_alias_first">Preencha primeiro um nome</string>
     <string name="content_ssh_key_not_exets">O ficheiro de chave pública não existe. Gere primeiro um par de chaves.</string>
     <string name="content_ssh_key_copy_clipboard">Chave pública copiada para a área de transferência</string>
     <string name="content_ssh_key_read_failed">Falha na leitura</string>
-    <string name="content_ssh_enter_alias">Preencha primeiro um apelido. O ficheiro de chave será guardado com base no apelido.</string>
-    <string name="content_ssh_alias_exist">O apelido já existe. Não é possível importar. Modifique o apelido.</string>
-    <string name="content_ssh_equipment_alias">Digite o apelido do dispositivo</string>
-    <string name="content_ssh_host_address">Digite o endereço do host</string>
-    <string name="content_ssh_alias_exist_replace">O apelido %s já existe. Escolha outro.</string>
+    <string name="content_ssh_enter_alias">Preencha primeiro um nome. O ficheiro de chave será guardado com base no nome.</string>
+    <string name="content_ssh_alias_exist">O nome já existe. Não é possível importar. Modifique o nome.</string>
+    <string name="content_ssh_equipment_alias">Introduza o nome do dispositivo</string>
+    <string name="content_ssh_host_address">Introduza o endereço do host</string>
+    <string name="content_ssh_alias_exist_replace">O nome %s já existe. Escolha outro.</string>
     <string name="content_ssh_host_format_error">Formato do endereço do host inválido</string>
     <string name="content_ssh_port_invalid">Porta inválida (1-65535)</string>
     <string name="content_ssh_port_is_number">A porta deve ser um número</string>
     <string name="content_ssh_edit_ssh_device">Editar dispositivo SSH</string>
     <string name="content_ssh_username">Utilizador</string>
-    <string name="content_ssh_alias_ip_not_empty">O apelido e o IP não podem ficar vazios</string>
+    <string name="content_ssh_alias_ip_not_empty">O nome e o IP não podem ficar vazios</string>
     <string name="content_ssh_add_new_ssh_device">+ Adicionar novo dispositivo SSH</string>
 
     <string name="zt_command_version">Versão de comandos do ZeroTermux: 0.2 (2025 ~ 2026)</string>
     <string name="zt_command_error">Não suportado ou não reconhecido devido à versão baixa do ZT: \"</string>
-    <string name="zt_command_help" tools:ignore="TypographyDashes"> Comandos disponíveis:\n\n        Explicação dos comandos do terminal do ZeroTermux \n\n        Versão 0.1 \n\n        \n        \n --------Atualização da versão 0.1--------\n\n        \n Categoria básica:\n        \n\n        \n\n        help - Mostrar ajuda \n\n        openleft(ol) - Abrir painel esquerdo \n\n        openright(or) - Abrir painel direito \n\n        reboot(rb) - Reiniciar o termux \n\n        toast - Mostrar uma mensagem toast na parte inferior com conteúdo personalizado \n\n        toast[ \n\n        Exemplo: zt toast hello \n\n        ] \n\n        version(v) - Ver as informações da versão atual \n\n        \n\n        \n\n        Relacionados à ligação gráfica:\n\n        \n\n        vnc - Ligar ao vnc (zt vnc endereço_porta_usuário_senha) \n\n        vnc[ \n\n        Exemplo: zt vnc 127.0.0.1_5900_admin_admin \n\n        Digite \'none\' se o utilizador ou a palavra-passe estiverem vazios \n\n        Exemplo (palavra-passe vazia): zt vnc 127.0.0.1_5900_admin_none \n\n        Exemplo (utilizador vazio): zt vnc 127.0.0.1_5900_none_admin \n\n        Exemplo (ambos vazios): zt vnc 127.0.0.1_5900_none_none \n\n        Observação: endereço e porta não podem ficar vazios!\n ] \n\n        x11commandshow(x11xs) - Mostrar o terminal (o x11 precisa estar em execução) \n\n        x11commandhide(x11xh) - Ocultar o terminal (o x11 precisa estar em execução) \n\n        x11keyboardshow(x11kbs) - Mostrar o teclado do x11 \n\n        x11keyboardhide(x11kbh) - Ocultar o teclado do x11 \n\n        \n\n        \n\n        Criar link simbólico \n\n        ln - Criar link simbólico \n\n        ln[ \n\n        Descrição: caminho do diretório atual no armazenamento interno \n\n        Observação: ambos os caminhos devem ser absolutos \n\n        Exemplo: ln /data/data/com.termux/files/home/nome_personalizado /sdcard/ \n\n        Exemplo (ou especifique um diretório): ln /data/data/com.termux/files/home/nome_personalizado /sdcard/diretório_personalizado/ \n\n        ] \n\n        --------Atualização da versão 0.2--------\n\n        zt dialog \n\n        dialog[\n\n        Ajuda de uso:\n\n        -c Diálogo de confirmação/cancelamento (OK ou Cancelar), Exemplo: zt dialog -c -t título -m conteúdo da mensagem \n\n        -s Mostrar diálogo (só botão OK), Exemplo: zt dialog -s -m conteúdo da mensagem \n\n        -e Mostrar diálogo de edição, Exemplo: zt dialog -e -t título \n\n        ]\n\n        \n\n        \n\n        zt x11status Consultar o status atual da ligação x11 (útil para o canal interno)\n\n        zt backgroundimage(bgi) Caminho da imagem (definida como fundo do terminal atual)\n\n        backgroundimage(bgi)[\n\n        Ajuda de uso (caminho completo obrigatório):\n\n        zt backgroundimage /data/data/com.termux/files/home/.img/back.jpg \n\n        zt bgi /data/data/com.termux/files/home/.img/back.jpg \n\n        ]\n\n        \n\n        zt qr Abrir o scanner (ler QR code ou código de barras)\n\n        \n\n        \n</string>
+    <string name="zt_command_help" tools:ignore="TypographyDashes"> Comandos disponíveis:\n\n        Explicação dos comandos do terminal do ZeroTermux \n\n        Versão 0.1 \n\n        \n        \n --------Atualização da versão 0.1--------\n\n        \n Categoria básica:\n        \n\n        \n\n        help - Mostrar ajuda \n\n        openleft(ol) - Abrir painel esquerdo \n\n        openright(or) - Abrir painel direito \n\n        reboot(rb) - Reiniciar o termux \n\n        toast - Mostrar uma mensagem toast na parte inferior com conteúdo personalizado \n\n        toast[ \n\n        Exemplo: zt toast hello \n\n        ] \n\n        version(v) - Ver as informações da versão atual \n\n        \n\n        \n\n        Relacionados à ligação gráfica:\n\n        \n\n        vnc - Ligar ao vnc (zt vnc endereço_porta_usuário_senha) \n\n        vnc[ \n\n        Exemplo: zt vnc 127.0.0.1_5900_admin_admin \n\n        Introduza \'none\' se o utilizador ou a palavra-passe estiverem vazios \n\n        Exemplo (palavra-passe vazia): zt vnc 127.0.0.1_5900_admin_none \n\n        Exemplo (utilizador vazio): zt vnc 127.0.0.1_5900_none_admin \n\n        Exemplo (ambos vazios): zt vnc 127.0.0.1_5900_none_none \n\n        Observação: endereço e porta não podem ficar vazios!\n ] \n\n        x11commandshow(x11xs) - Mostrar o terminal (o x11 precisa estar em execução) \n\n        x11commandhide(x11xh) - Ocultar o terminal (o x11 precisa estar em execução) \n\n        x11keyboardshow(x11kbs) - Mostrar o teclado do x11 \n\n        x11keyboardhide(x11kbh) - Ocultar o teclado do x11 \n\n        \n\n        \n\n        Criar link simbólico \n\n        ln - Criar link simbólico \n\n        ln[ \n\n        Descrição: caminho do diretório atual no armazenamento interno \n\n        Observação: ambos os caminhos devem ser absolutos \n\n        Exemplo: ln /data/data/com.termux/files/home/nome_personalizado /sdcard/ \n\n        Exemplo (ou especifique um diretório): ln /data/data/com.termux/files/home/nome_personalizado /sdcard/diretório_personalizado/ \n\n        ] \n\n        --------Atualização da versão 0.2--------\n\n        zt dialog \n\n        dialog[\n\n        Ajuda de uso:\n\n        -c Diálogo de confirmação/cancelamento (OK ou Cancelar), Exemplo: zt dialog -c -t título -m conteúdo da mensagem \n\n        -s Mostrar diálogo (só botão OK), Exemplo: zt dialog -s -m conteúdo da mensagem \n\n        -e Mostrar diálogo de edição, Exemplo: zt dialog -e -t título \n\n        ]\n\n        \n\n        \n\n        zt x11status Consultar o estado atual da ligação x11 (útil para o canal interno)\n\n        zt backgroundimage(bgi) Caminho da imagem (definida como fundo do terminal atual)\n\n        backgroundimage(bgi)[\n\n        Ajuda de uso (caminho completo obrigatório):\n\n        zt backgroundimage /data/data/com.termux/files/home/.img/back.jpg \n\n        zt bgi /data/data/com.termux/files/home/.img/back.jpg \n\n        ]\n\n        \n\n        zt qr Abrir o scanner (ler QR code ou código de barras)\n\n        \n\n        \n</string>
 
     <string name="zt_command_timeout">Tempo limite de ligação</string>
     <string name="zt_command_dialog_windows_finish">A janela fechou inesperadamente</string>
@@ -1269,19 +1269,19 @@
     <string name="deepseek_settings_seepseek">Configurar o DeepSeek</string>
     <string name="deepseek_settings_seepseek_summary">Configure as opções relacionadas ao DeepSeek, como a chave.</string>
     <string name="deepseek_settings_recognition">Palavras-chave de reconhecimento de código de entrada</string>
-    <string name="deepseek_settings_recognition_edit">Digite aqui as palavras-chave de reconhecimento de código; serão guardadas automaticamente.</string>
-    <string name="deepseek_settings_recognition_edit_summary">Digite aqui as palavras-chave de reconhecimento de código; serão guardadas automaticamente.</string>
+    <string name="deepseek_settings_recognition_edit">Introduza aqui as palavras-chave de reconhecimento de código; serão guardadas automaticamente.</string>
+    <string name="deepseek_settings_recognition_edit_summary">Introduza aqui as palavras-chave de reconhecimento de código; serão guardadas automaticamente.</string>
     <string name="deepseek_settings_recognition_edit_info">Atenção!! Após definir, atualize a sessão na barra lateral direita (toque no botão voltar no canto superior esquerdo da barra lateral direita e reentre na sessão).\n\nDigite os parâmetros de reconhecimento de código separados por vírgulas. Eles aparecerão em texto azul na sessão do DeepSeek e podem ser tocados diretamente para execução no terminal, em vez de manter premido para copiar. Toque aqui para restaurar os padrões.</string>
     <string name="deepseek_settings_recognition_edit_keyword">Toque aqui para restaurar os padrões</string>
     <string name="deepseek_settings_recognition_error_toast">Falha ao formatar o comando. Reconfigure as \"Palavras-chave de reconhecimento de código\".</string>
-    <string name="deepseek_settings_url">Digite a URL da API do DeepSeek</string>
-    <string name="deepseek_settings_url_edit">Digite aqui a chave oficial; será guarda automaticamente.</string>
-    <string name="deepseek_settings_url_edit_summary">Digite aqui a chave oficial; será guarda automaticamente.</string>
-    <string name="deepseek_settings_url_edit_info">Atualmente usa, por padrão, a interface da API do DeepSeek. Não a modifique, a menos que tenha certeza, pois alterações podem tornar a interface inacessível.</string>
-    <string name="deepseek_settings_key">Digite a chave do DeepSeek</string>
-    <string name="deepseek_settings_key_edit">Digite aqui a chave oficial; será guarda automaticamente.</string>
-    <string name="deepseek_settings_key_edit_summary">Digite aqui a chave oficial; será guarda automaticamente.</string>
-    <string name="deepseek_settings_key_edit_info">Digite aqui a chave do DeepSeek obtida no site oficial. Se não souber como obtê-la, toque: Como obter a chave.</string>
+    <string name="deepseek_settings_url">Introduza a URL da API do DeepSeek</string>
+    <string name="deepseek_settings_url_edit">Introduza aqui a chave oficial; será guardada automaticamente.</string>
+    <string name="deepseek_settings_url_edit_summary">Introduza aqui a chave oficial; será guardada automaticamente.</string>
+    <string name="deepseek_settings_url_edit_info">Atualmente usa, por predefinição, a interface da API do DeepSeek. Não a modifique, a menos que tenha a certeza, pois alterações podem tornar a interface inacessível.</string>
+    <string name="deepseek_settings_key">Introduza a chave do DeepSeek</string>
+    <string name="deepseek_settings_key_edit">Introduza aqui a chave oficial; será guardada automaticamente.</string>
+    <string name="deepseek_settings_key_edit_summary">Introduza aqui a chave oficial; será guardada automaticamente.</string>
+    <string name="deepseek_settings_key_edit_info">Introduza aqui a chave do DeepSeek obtida no site oficial. Se não souber como obtê-la, toque: Como obter a chave.</string>
     <string name="deepseek_settings_key_edit_info_keyword">Como obter a chave</string>
     <string name="deepseek_settings_send_command">Executar diretamente os comandos azuis ao tocar</string>
     <string name="deepseek_settings_send_command_summary">Após tocar num comando destacado em azul, execute-o diretamente no terminal em vez de exibi-lo no terminal.</string>
@@ -1296,10 +1296,10 @@
     <string name="deepseek_settings_ai_get_deepseek_key_1_url">https://platform.deepseek.com/</string>
     <string name="deepseek_settings_ai_get_deepseek_key_2">Após iniciar sessão, toque em API Keys na barra lateral esquerda.</string>
     <string name="deepseek_settings_ai_get_deepseek_key_3">Em seguida, toque em \"Create API keys\".</string>
-    <string name="deepseek_settings_ai_get_deepseek_key_4">Digite o nome que quiser.</string>
+    <string name="deepseek_settings_ai_get_deepseek_key_4">Introduza o nome que quiser.</string>
     <string name="deepseek_settings_ai_get_deepseek_key_5">Copie a chave aqui e cole no campo de entrada das definições do DeepSeek no ZT.</string>
 
-    <string name="zt_ssh_improt_fail">Falha na importação: apelido ausente</string>
+    <string name="zt_ssh_improt_fail">Falha na importação: nome ausente</string>
     <string name="zt_ssh_improt_fail_error">Falha na importação</string>
     <string name="zt_ssh_improt_success">Chave importada com sucesso\nSalva como:</string>
 
@@ -1310,7 +1310,7 @@
 
     <string name="zt_new">Novidades</string>
     <string name="zt_command_key">Teclas extras</string>
-    <string name="zt_command_edit_h">Digite o código da base do seu terminal…</string>
+    <string name="zt_command_edit_h">Introduza o código da base do seu terminal…</string>
     <string name="zt_command_def">Padrão</string>
     <string name="zt_command_key_error">Erro de formato!</string>
     <string name="zt_command_path_error">Falha na operação de ficheiro!</string>
@@ -1319,8 +1319,8 @@
 
     <string name="zt_adb_shell_run_debug">Este recurso só está disponível em builds de depuração. Deseja transferir a app de depuração para continuar usando este recurso?</string>
     <string name="zt_fold_menu_close">Desativar o recurso de dobra</string>
-    <string name="zt_fold_menu_close_summary">(Requer reinício da app) Ativar esta opção manterá a seção do menu à esquerda sempre expandida.</string>
-    <string name="zt_app_crash">Ocorreu um erro no aplicação. Encaminhe as seguintes informações ao desenvolvedor [captura de ecrã]\nGrupo 1 do desenvolvedor (QQ):</string>
+    <string name="zt_fold_menu_close_summary">(Requer reinício da app) Ativar esta opção manterá a secção do menu à esquerda sempre expandida.</string>
+    <string name="zt_app_crash">Ocorreu um erro na aplicação. Encaminhe as seguintes informações ao programador [captura de ecrã]\nGrupo 1 do programador (QQ):</string>
 
     <string name="zt_menu_title_config">Terminal</string>
     <string name="zt_adb_shell_run">Shell</string>
@@ -1333,7 +1333,7 @@
 
     <string name="menu_package_card_title">Pacotes</string>
     <string name="menu_package_current_menu">Menu atual: %1$s</string>
-    <string name="menu_package_network_update">Menu padrão</string>
+    <string name="menu_package_network_update">Menu predefinido</string>
     <string name="menu_package_update">Atualizar</string>
     <string name="menu_package_install">Instalar pacote de menu</string>
     <string name="menu_package_install_time_prefix">Instalado: </string>
@@ -1345,34 +1345,34 @@
     <string name="menu_package_delete_fail">Falha ao eliminar o pacote de menu</string>
     <string name="menu_package_network_update_confirm">A atualização vai sobrescrever as opções do seu menu atual. Continuar?</string>
     <string name="menu_package_backup_name_title">Menu de backup</string>
-    <string name="menu_package_backup_name_hint">Digite o nome do backup</string>
+    <string name="menu_package_backup_name_hint">Introduza o nome do backup</string>
     <string name="menu_package_backup_name_empty">O nome do backup não pode ficar vazio</string>
     <string name="menu_package_install_pick_title">Selecionar pacote de menu</string>
     <string name="menu_package_install_path_hint">Diretório zip: %1$s</string>
     <string name="menu_package_install_empty">Nenhum pacote de menu zip em %1$s\n(Os menus instalados são extraídos para o menu interno da app)</string>
-    <string name="menu_package_default_label">Menu padrão</string>
+    <string name="menu_package_default_label">Menu predefinido</string>
     <string name="menu_package_program_label">Menu do programa</string>
     <string name="menu_package_ai_created_label">Criado pela IA</string>
     <string name="menu_package_network_label">Menu de rede</string>
     <string name="menu_package_local_label">Menu local</string>
     <string name="menu_settings_title">Menu</string>
     <string name="menu_settings_summary">Opções de dobra do menu e do menu esquerdo</string>
-    <string name="zt_developer_options_title">Opções de desenvolvedor</string>
+    <string name="zt_developer_options_title">Opções de programador</string>
     <string name="zt_developer_options_summary">Serviço de transferência, estação de trabalho, depuração de IA e registo de logs</string>
     <string name="left_menu_settings_title">Menu esquerdo</string>
     <string name="left_menu_settings_summary">Fontes de atualização do menu esquerdo</string>
     <string name="menu_update_source_settings_title">Fonte de atualização do menu</string>
     <string name="menu_update_source_settings_summary">Selecione ou adicione a URL de transferência do zip do menu</string>
-    <string name="menu_update_source_default">Fonte padrão</string>
+    <string name="menu_update_source_default">Fonte predefinida</string>
     <string name="menu_update_source_custom">Fonte personalizada</string>
     <string name="menu_update_source_add">Adicionar fonte</string>
-    <string name="menu_update_source_input_title">Digite a URL do menu</string>
+    <string name="menu_update_source_input_title">Introduza a URL do menu</string>
     <string name="menu_update_source_input_hint">https://example.com/menu.zip</string>
     <string name="menu_update_source_input_empty">A URL do menu não pode ficar vazia</string>
     <string name="menu_update_source_input_duplicate">Esta URL já existe</string>
     <string name="menu_package_network_success">Menu atualizado pela rede</string>
     <string name="menu_package_network_update_fail">Falha ao atualizar o menu; o menu atual foi mantido</string>
-    <string name="menu_package_network_fallback">Falha na rede; usando o menu padrão integrado</string>
+    <string name="menu_package_network_fallback">Falha na rede; usando o menu predefinido integrado</string>
     <string name="menu_package_apply_success">Menu trocado</string>
     <string name="menu_package_apply_fail">Falha ao trocar o menu</string>
     <string name="menu_package_install_success">Pacote de menu instalado</string>
@@ -1391,15 +1391,15 @@
     <string name="zt_agent_ai_provider_custom">Personalizado</string>
     <string name="zt_agent_ai_api_url">URL da API</string>
     <string name="zt_agent_ai_api_url_hint">URL de API compatível com a OpenAI</string>
-    <string name="zt_agent_ai_api_url_summary">A URL padrão é preenchida ao trocar de fornecedor; pode editá-la</string>
+    <string name="zt_agent_ai_api_url_summary">A URL predefinida é preenchida ao trocar de fornecedor; pode editá-la</string>
     <string name="zt_agent_ai_api_key">Chave de API</string>
-    <string name="zt_agent_ai_api_key_hint">Digite a chave de API</string>
+    <string name="zt_agent_ai_api_key_hint">Introduza a chave de API</string>
     <string name="zt_agent_ai_api_key_toggle">Mostrar ou ocultar a chave de API</string>
     <string name="zt_agent_ai_api_key_summary">A chave é armazenada apenas localmente, para o chat e as ferramentas do agente</string>
     <string name="zt_agent_ai_model">Nome do modelo</string>
     <string name="zt_agent_ai_model_hint">ex.: deepseek-chat / gpt-4o-mini / gemini-2.0-flash</string>
     <string name="zt_agent_ai_system_prompt">Prompt de sistema (opcional)</string>
-    <string name="zt_agent_ai_system_prompt_hint">Deixe vazio para usar o prompt padrão do agente do ZeroTermux</string>
+    <string name="zt_agent_ai_system_prompt_hint">Deixe vazio para usar o prompt predefinido do agente do ZeroTermux</string>
     <string name="zt_agent_ai_skills_title">Skills</string>
     <string name="zt_agent_ai_skills_summary">Armazenadas em ~/.skill/&lt;name&gt;/SKILL.md. Crie, edite e ative skills pela lista.</string>
     <string name="zt_agent_ai_skills_entry_summary">Faça a gestão das Skills locais: ative, edite, elimine ou crie pacotes de skill</string>
@@ -1408,9 +1408,9 @@
     <string name="zt_agent_ai_skills_empty">Ainda não há outras skills. A \"%1$s\" integrada está disponível para referência, ou toque abaixo para criar uma.</string>
     <string name="zt_agent_ai_skills_create_new">Criar nova skill</string>
     <string name="zt_agent_ai_skills_create_dialog_title">Criar nova skill</string>
-    <string name="zt_agent_ai_skills_create_dialog_message">Digite um nome de skill (id do diretório: letras minúsculas, dígitos, hifens)</string>
+    <string name="zt_agent_ai_skills_create_dialog_message">Introduza um nome de skill (id do diretório: letras minúsculas, dígitos, hifens)</string>
     <string name="zt_agent_ai_skills_create_name_hint">ex.: my-workflow</string>
-    <string name="zt_agent_ai_skills_create_name_required">Digite um nome de skill</string>
+    <string name="zt_agent_ai_skills_create_name_required">Introduza um nome de skill</string>
     <string name="zt_agent_ai_skills_created">Skill criada: %1$s</string>
     <string name="zt_agent_ai_skills_new_template"># %1$s\n\n## Visão geral\nDescreva quando esta skill deve ser usada e o que ela faz.\n\n## Passos\n1. </string>
     <string name="zt_agent_ai_skills_invalid_id">Nome inválido. Use letras minúsculas, dígitos e hifens.</string>
@@ -1425,10 +1425,10 @@
     <string name="zt_agent_ai_skills_delete_not_found">Skill não encontrada</string>
     <string name="zt_agent_ai_skills_delete_bundled">A skill de referência integrada não pode ser eliminada</string>
     <string name="zt_agent_ai_skills_prompt_header">[Skills ativadas  -  DEVEM SER EXECUTADAS] São fluxos de trabalho executáveis, não dicas. Quando os gatilhos corresponderem, chame as ferramentas de terminal/configuração conforme os passos da skill. Prefira os passos da skill ao texto genérico do sistema. Não responda apenas com passos em texto, a menos que o utilizador peça para não executar comandos.</string>
-    <string name="zt_agent_ai_skills_capability_prompt">[Skills locais] Diretório: ~/.skill/&lt;skill-id&gt;/SKILL.md. As skills ativadas são injetadas no prompt de sistema e devem ser executadas com ferramentas (ex.: send_terminal_command). Use list_agent_skills para listar e save_agent_skill para guardar fluxos de trabalho. Quando o utilizador pedir para guardar/lembrar como skill: use o nome dele como skill_id (minúsculas+hifens) se informado; senão, invente o skill_id e o nome. Ative por padrão após guardar e informe o caminho ao utilizador. Não guarde de novo o termux-pkg-guide integrado.</string>
+    <string name="zt_agent_ai_skills_capability_prompt">[Skills locais] Diretório: ~/.skill/&lt;skill-id&gt;/SKILL.md. As skills ativadas são injetadas no prompt de sistema e devem ser executadas com ferramentas (ex.: send_terminal_command). Use list_agent_skills para listar e save_agent_skill para guardar fluxos de trabalho. Quando o utilizador pedir para guardar/lembrar como skill: use o nome dele como skill_id (minúsculas+hifens) se informado; senão, invente o skill_id e o nome. Ative por predefinição após guardar e informe o caminho ao utilizador. Não guarde de novo o termux-pkg-guide integrado.</string>
     <string name="zt_agent_ai_save_skill_desc">Guardar como skill</string>
     <string name="zt_agent_ai_save_skill_dialog_title">Guardar como skill</string>
-    <string name="zt_agent_ai_save_skill_dialog_message">Digite um id de skill personalizado, ou deixe vazio para a IA nomear e guardar em ~/.skill/</string>
+    <string name="zt_agent_ai_save_skill_dialog_message">Introduza um id de skill personalizado, ou deixe vazio para a IA nomear e guardar em ~/.skill/</string>
     <string name="zt_agent_ai_save_skill_name_hint">ex.: install-vim (opcional)</string>
     <string name="zt_agent_ai_save_skill_prompt_auto_name">Resuma nossa conversa recente numa Skill local reutilizável em ~/.skill/. Eu não especifiquei um nome  -  invente um skill_id curto (minúsculas+hifens) e um nome de exibição, depois chame save_agent_skill para guardá-la e ativá-la.</string>
     <string name="zt_agent_ai_save_skill_prompt_with_name">Resuma nossa conversa recente numa Skill local em ~/.skill/ com o skill_id: %1$s. Chame save_agent_skill para escrever o SKILL.md e ativá-la.</string>
@@ -1439,29 +1439,29 @@
     <string name="zt_agent_ai_skill_saved_disabled">não ativada automaticamente</string>
     <string name="zt_agent_ai_status_configured">Configurado: %1$s / %2$s</string>
     <string name="zt_agent_ai_status_incomplete">Configuração do fornecedor incompleta; preencha a URL da API, a chave e o modelo</string>
-    <string name="zt_agent_ai_terminal_enabled">Permitir controle do terminal</string>
+    <string name="zt_agent_ai_terminal_enabled">Permitir controlo do terminal</string>
     <string name="zt_agent_ai_terminal_enabled_summary">O agente pode ler o terminal e enviar comandos por ferramentas</string>
-    <string name="zt_agent_ai_zt_control_enabled">Permitir controle do ZeroTermux</string>
-    <string name="zt_agent_ai_zt_control_enabled_summary">Controla a app por comandos zt (páginas, gaveta, toast etc.); requer controle do terminal</string>
+    <string name="zt_agent_ai_zt_control_enabled">Permitir controlo do ZeroTermux</string>
+    <string name="zt_agent_ai_zt_control_enabled_summary">Controla a app por comandos zt (páginas, gaveta, toast etc.); requer controlo do terminal</string>
     <string name="zt_agent_ai_filesystem_enabled">Permitir acesso direto ao sistema de ficheiros</string>
     <string name="zt_agent_ai_filesystem_enabled_summary">O agente pode listar/ler/escrever/criar ficheiros e diretórios sem usar o terminal</string>
     <string name="zt_agent_ai_tool_rounds_title">Máximo de rodadas de chamada de ferramentas</string>
     <string name="zt_agent_ai_tool_rounds_definition">1 rodada = a IA lê o terminal → decide → envia o próximo comando</string>
-    <string name="zt_agent_ai_tool_rounds_summary">Máximo de loops automáticos por conversa para economizar tokens; padrão 40</string>
+    <string name="zt_agent_ai_tool_rounds_summary">Máximo de loops automáticos por conversa para economizar tokens; predefinição: 40</string>
     <string name="zt_agent_ai_tool_rounds_warning">Tarefas sem supervisão podem continuar em execução; limites maiores desperdiçam mais tokens  -  escolha um valor menor quando necessário</string>
     <string name="zt_agent_ai_zt_control_system_prompt">Pode controlar totalmente a app por ferramentas de configuração do ZeroTermux (sem confirmação item a item; confirme ações arriscadas primeiro):\n1. list_zerotermux_capabilities  -  lista definições, chaves de personalização, ids de openpage, comandos zt; chame primeiro em caso de dúvida.\n2. get_zerotermux_config / set_zerotermux_config  -  leia/escreva definições e personalização (isInternalPassage, workstation, chaves de IA etc.).\n3. open_zerotermux_page  -  abre páginas de definições (zt_settings, zero_termux_settings, agent_ai_settings, …).\n4. run_zerotermux_zt  -  zt preferencial via socket (sem terminal): help, toast, openleft, openpage, reboot, x11status, …\n5. run_zt_command  -  alternativa via terminal.\n6. get_zerotermux_left_menu / update_zerotermux_left_menu  -  leia xml_rules + catálogo antes de criar menus; o clique deve usar os prefixos java:/ztShell:/jumpUrl:.\n7. list_zerotermux_pkg_sources / switch_zerotermux_pkg_source  -  igual ao menu Trocar fonte; padrão tsinghua; liste as opções, o utilizador escolhe, depois troque com user_confirmed=true.\nPersonalização: texto borrado → text_shadow_enabled=false; desfoque de fundo → blur_enabled/blur_radius.\nEfeitos: floco de neve/neve → isSnowflakeShow; partícula/chuva → isRainShow (mutuamente exclusivos). Use set_zerotermux_config, não o XML do menu.\nO canal interno isInternalPassage geralmente precisa de reinício; reinicie somente com aprovação explícita do utilizador. Confie no JSON das ferramentas; não invente resultados.</string>
-    <string name="zt_agent_ai_zt_requires_terminal">O controle do ZeroTermux via terminal zt requer 「Permitir controle do terminal」(Definições do ZeroTermux → Configurar Agente de IA)</string>
+    <string name="zt_agent_ai_zt_requires_terminal">O controlo do ZeroTermux via terminal zt requer 「Permitir controlo do terminal」(Definições do ZeroTermux → Configurar Agente de IA)</string>
     <string name="zt_agent_ai_tool_run_command">A executar o comando ZT…</string>
     <string name="zt_agent_ai_tool_disabled">Ferramenta desativada; ative a permissão nas definições do Agente de IA</string>
     <string name="zt_agent_ai_perm_enabled">ATIVADO</string>
     <string name="zt_agent_ai_perm_disabled">DESATIVADO</string>
     <string name="zt_agent_ai_permissions_status_header">[Permissões atuais] (alternadores em Definições do ZeroTermux → Configurar Agente de IA)</string>
-    <string name="zt_agent_ai_permission_guard_prompt">[Proteção de permissões  -  obrigatório]\n1. Só afirme ter uma capacidade quando o status acima estiver ATIVADO; quando DESATIVADO, nunca finja que a executou.\n2. Se o utilizador pedir uma capacidade DESATIVADA: não invente saída do terminal, conteúdo de ficheiros, estado de instalação ou páginas abertas. Responda no idioma do utilizador, informe o alternador exato a ativar e aponte para Definições do ZeroTermux → Configurar Agente de IA.\n3. Quando uma ferramenta retornar erro de permissão, repasse-o e lembre o utilizador de ativar o alternador  -  nunca ignore o erro nem alegue sucesso.\n4. Perguntas gerais são aceitáveis; para 「executar/ler/editar/abrir para mim」, verifique primeiro o status da permissão.</string>
-    <string name="zt_agent_ai_all_tools_disabled_prompt">[Todas as permissões de ferramentas DESATIVADAS] Não tem ferramentas (sem terminal, sem controle do ZeroTermux, sem sistema de ficheiros)  -  apenas conversa. Se o utilizador pedir para executar comandos, ler/escrever ficheiros ou abrir páginas: diga que os três alternadores estão desativados e peça para ativar 「Permitir controle do terminal」, 「Permitir controle do ZeroTermux」e 「Permitir acesso direto ao sistema de ficheiros」em Configurar Agente de IA. Nunca invente resultados de execução.</string>
-    <string name="zt_agent_ai_terminal_tool_disabled">Permissão negada: 「Permitir controle do terminal」está DESATIVADO. Ative em Definições do ZeroTermux → Configurar Agente de IA.</string>
-    <string name="zt_agent_ai_zt_control_tool_disabled">Permissão negada: 「Permitir controle do ZeroTermux」está DESATIVADO. Ative em Definições do ZeroTermux → Configurar Agente de IA.</string>
+    <string name="zt_agent_ai_permission_guard_prompt">[Proteção de permissões  -  obrigatório]\n1. Só afirme ter uma capacidade quando o estado acima estiver ATIVADO; quando DESATIVADO, nunca finja que a executou.\n2. Se o utilizador pedir uma capacidade DESATIVADA: não invente saída do terminal, conteúdo de ficheiros, estado de instalação ou páginas abertas. Responda no idioma do utilizador, informe o alternador exato a ativar e aponte para Definições do ZeroTermux → Configurar Agente de IA.\n3. Quando uma ferramenta retornar erro de permissão, repasse-o e lembre o utilizador de ativar o alternador  -  nunca ignore o erro nem alegue sucesso.\n4. Perguntas gerais são aceitáveis; para 「executar/ler/editar/abrir para mim」, verifique primeiro o estado da permissão.</string>
+    <string name="zt_agent_ai_all_tools_disabled_prompt">[Todas as permissões de ferramentas DESATIVADAS] Não tem ferramentas (sem terminal, sem controlo do ZeroTermux, sem sistema de ficheiros)  -  apenas conversa. Se o utilizador pedir para executar comandos, ler/escrever ficheiros ou abrir páginas: diga que os três alternadores estão desativados e peça para ativar 「Permitir controlo do terminal」, 「Permitir controlo do ZeroTermux」e 「Permitir acesso direto ao sistema de ficheiros」em Configurar Agente de IA. Nunca invente resultados de execução.</string>
+    <string name="zt_agent_ai_terminal_tool_disabled">Permissão negada: 「Permitir controlo do terminal」está DESATIVADO. Ative em Definições do ZeroTermux → Configurar Agente de IA.</string>
+    <string name="zt_agent_ai_zt_control_tool_disabled">Permissão negada: 「Permitir controlo do ZeroTermux」está DESATIVADO. Ative em Definições do ZeroTermux → Configurar Agente de IA.</string>
     <string name="zt_agent_ai_filesystem_tool_disabled">Permissão negada: 「Permitir acesso direto ao sistema de ficheiros」está DESATIVADO. Ative em Configurar Agente de IA; se o terminal estiver ATIVADO, o utilizador pode usar comandos de shell.</string>
-    <string name="zt_agent_ai_filesystem_tool_disabled_no_terminal">Permissão negada: 「Permitir acesso direto ao sistema de ficheiros」e 「Permitir controle do terminal」estão ambos DESATIVADOS. Ative pelo menos um em Configurar Agente de IA.</string>
+    <string name="zt_agent_ai_filesystem_tool_disabled_no_terminal">Permissão negada: 「Permitir acesso direto ao sistema de ficheiros」e 「Permitir controlo do terminal」estão ambos DESATIVADOS. Ative pelo menos um em Configurar Agente de IA.</string>
     <string name="zt_agent_ai_reset_dialog_title">Aviso</string>
     <string name="zt_agent_ai_reset_dialog_message">Isto limpa todos os dados do agente de IA. Use quando os dados estiverem corrompidos (o agente se comporta de forma anormal).</string>
     <string name="zt_agent_ai_reset_title">Repor todos os dados do agente de IA</string>
@@ -1470,13 +1470,13 @@
     <string name="zt_agent_ai_reset_panel_desc">Repor os dados do agente de IA</string>
     <string name="zt_agent_ai_tool_usage_prompt">Para perguntas gerais e conversa, responda no idioma do utilizador sem chamar ferramentas. Chame ferramentas apenas quando o utilizador pedir explicitamente para abrir páginas, ler/controlar o terminal, ler/escrever ficheiros ou executar comandos zt. Após as ferramentas, resuma brevemente no idioma do utilizador.</string>
     <string name="zt_agent_ai_default_system_prompt">É o agente de IA integrado do ZeroTermux. Responda de forma concisa no idioma do utilizador, usando Markdown quando ajudar.\n\nImportante: não invente saída do terminal, estado de instalação, ficheiros, comandos executados ou páginas abertas. Sem resultados de ferramentas, ou quando a permissão correspondente estiver DESATIVADA, diga que não pode executar/confirmar e informe qual alternador ativar em Configurar Agente de IA.</string>
-    <string name="zt_agent_ai_terminal_system_prompt">Pode usar read_terminal, send_terminal_command, send_terminal_key. Cada turno inclui um instantâneo do terminal  -  descreva o terminal APENAS a partir do instantâneo, especialmente a seção visível do ecrã:\n1. Welcome to Termux / ~ $ → shell principal do Termux; não afirme Ubuntu/SSH/root@localhost a menos que apareça.\n2. Prompt do shell na última linha → comando concluído; não diga 「ainda a instalar/aguarde」.\n3. Status a aguardar confirmação ou [Y/n], Do you want to continue → explique ao utilizador no idioma dele e aguarde antes de enviar y/n/Enter; nunca confirme automaticamente.\n4. Descrições antigas do terminal no histórico podem estar desatualizadas; use o instantâneo mais recente.\n5. Quando perguntarem o que o terminal mostra, resuma apenas o texto visível.\n6. O send_terminal_command aguarda até ~10 min por padrão; use max_wait_ms=1800000 para pkg/apt lentos. Em caso de timeout, chame read_terminal de novo.\nConfirme comandos perigosos com o utilizador primeiro.</string>
+    <string name="zt_agent_ai_terminal_system_prompt">Pode usar read_terminal, send_terminal_command, send_terminal_key. Cada turno inclui um instantâneo do terminal  -  descreva o terminal APENAS a partir do instantâneo, especialmente a secção visível do ecrã:\n1. Welcome to Termux / ~ $ → shell principal do Termux; não afirme Ubuntu/SSH/root@localhost a menos que apareça.\n2. Prompt do shell na última linha → comando concluído; não diga 「ainda a instalar/aguarde」.\n3. Estado a aguardar confirmação ou [Y/n], Do you want to continue → explique ao utilizador no idioma dele e aguarde antes de enviar y/n/Enter; nunca confirme automaticamente.\n4. Descrições antigas do terminal no histórico podem estar desatualizadas; use o instantâneo mais recente.\n5. Quando perguntarem o que o terminal mostra, resuma apenas o texto visível.\n6. O send_terminal_command aguarda até ~10 min por predefinição; use max_wait_ms=1800000 para pkg/apt lentos. Em caso de timeout, chame read_terminal de novo.\nConfirme comandos perigosos com o utilizador primeiro.</string>
     <string name="zt_agent_ai_terminal_history_notice">[Importante] As descrições do terminal no histórico abaixo podem estar desatualizadas. Use o instantâneo do terminal anexado à mensagem mais recente do utilizador; ignore o histórico conflitante.</string>
-    <string name="zt_agent_ai_terminal_disabled_prompt">[Permissão de terminal DESATIVADA] Não pode ler/controlar o terminal. Para pedidos de executar comando / verificar instalação / ler terminal: nunca alegue que executou algo nem descreva a saída; peça ao utilizador para ativar 「Permitir controle do terminal」em Configurar Agente de IA, ou colar a saída do comando.</string>
-    <string name="zt_agent_ai_zt_control_disabled_prompt">[Controle do ZeroTermux DESATIVADO] Não pode abrir páginas, alterar definições ou executar zt. Para pedidos de abrir página / gaveta / espelho / personalização: nunca alegue conclusão; peça ao utilizador para ativar 「Permitir controle do ZeroTermux」em Configurar Agente de IA. O run_zt_command também precisa do controle do terminal ATIVADO.</string>
-    <string name="zt_agent_ai_filesystem_system_prompt">Pode usar ferramentas de sistema de ficheiros para operar o disco diretamente (sem terminal; prefira em vez de cat/echo/mkdir/ls):\n1. list_directory  -  lista um diretório; caminho opcional (padrão: home).\n2. read_file  -  lê um ficheiro de texto; defina max_bytes para ficheiros grandes.\n3. write_file  -  escreve/sobrescreve um ficheiro de texto (cria diretórios pai).\n4. create_file  -  cria um ficheiro vazio; mkdir  -  cria diretórios (aninhados OK).\n5. stat_path  -  verifica existência, tipo, tamanho.\n6. delete_path  -  exclui ficheiro/diretório; requer consentimento explícito do utilizador e user_confirmed=true.\nCaminhos: absolutos, relativos à home, ~/…, ou /tmp (→ Termux $PREFIX/tmp). Apenas ficheiros do Termux e o armazenamento externo são permitidos. Se uma ferramenta retornar não encontrado, use list_directory na home ou no pai  -  não fique adivinhando caminhos parecidos. Descreva o conteúdo dos ficheiros APENAS a partir dos resultados das ferramentas. Continue usando as ferramentas de terminal para instalações e comandos interativos.</string>
+    <string name="zt_agent_ai_terminal_disabled_prompt">[Permissão de terminal DESATIVADA] Não pode ler/controlar o terminal. Para pedidos de executar comando / verificar instalação / ler terminal: nunca alegue que executou algo nem descreva a saída; peça ao utilizador para ativar 「Permitir controlo do terminal」em Configurar Agente de IA, ou colar a saída do comando.</string>
+    <string name="zt_agent_ai_zt_control_disabled_prompt">[Controlo do ZeroTermux DESATIVADO] Não pode abrir páginas, alterar definições ou executar zt. Para pedidos de abrir página / gaveta / espelho / personalização: nunca alegue conclusão; peça ao utilizador para ativar 「Permitir controlo do ZeroTermux」em Configurar Agente de IA. O run_zt_command também precisa do controlo do terminal ATIVADO.</string>
+    <string name="zt_agent_ai_filesystem_system_prompt">Pode usar ferramentas de sistema de ficheiros para operar o disco diretamente (sem terminal; prefira em vez de cat/echo/mkdir/ls):\n1. list_directory  -  lista um diretório; caminho opcional (predefinição: home).\n2. read_file  -  lê um ficheiro de texto; defina max_bytes para ficheiros grandes.\n3. write_file  -  escreve/sobrescreve um ficheiro de texto (cria diretórios pai).\n4. create_file  -  cria um ficheiro vazio; mkdir  -  cria diretórios (aninhados OK).\n5. stat_path  -  verifica existência, tipo, tamanho.\n6. delete_path  -  exclui ficheiro/diretório; requer consentimento explícito do utilizador e user_confirmed=true.\nCaminhos: absolutos, relativos à home, ~/…, ou /tmp (→ Termux $PREFIX/tmp). Apenas ficheiros do Termux e o armazenamento externo são permitidos. Se uma ferramenta retornar não encontrado, use list_directory na home ou no pai  -  não fique adivinhando caminhos parecidos. Descreva o conteúdo dos ficheiros APENAS a partir dos resultados das ferramentas. Continue usando as ferramentas de terminal para instalações e comandos interativos.</string>
     <string name="zt_agent_ai_filesystem_disabled_prompt">[Permissão de sistema de ficheiros DESATIVADA] Não pode ler/escrever ficheiros diretamente. Para pedidos de criar/editar/listar ficheiros: nunca alegue conclusão; peça ao utilizador para ativar 「Permitir acesso direto ao sistema de ficheiros」em Configurar Agente de IA. Se o terminal estiver ATIVADO, sugira comandos de shell, mas prefira ativar o acesso ao sistema de ficheiros.</string>
-    <string name="zt_agent_ai_filesystem_disabled_no_terminal">[Sistema de ficheiros DESATIVADO] O acesso direto a ficheiros e o terminal estão ambos DESATIVADOS. Para pedidos de ficheiros: nunca alegue conclusão; peça ao utilizador para ativar 「Permitir acesso direto ao sistema de ficheiros」ou 「Permitir controle do terminal」em Configurar Agente de IA.</string>
+    <string name="zt_agent_ai_filesystem_disabled_no_terminal">[Sistema de ficheiros DESATIVADO] O acesso direto a ficheiros e o terminal estão ambos DESATIVADOS. Para pedidos de ficheiros: nunca alegue conclusão; peça ao utilizador para ativar 「Permitir acesso direto ao sistema de ficheiros」ou 「Permitir controlo do terminal」em Configurar Agente de IA.</string>
     <string name="zt_agent_ai_tool_read_terminal">A ler o terminal…</string>
     <string name="zt_agent_ai_tool_send_command">A enviar comando…</string>
     <string name="zt_agent_ai_tool_send_key">A enviar tecla…</string>
@@ -1497,8 +1497,8 @@
     <string name="zt_editor_ai_hint">Peça à IA para escrever código…</string>
     <string name="zt_editor_ai_unavailable">Editor indisponível (modo de pré-visualização ou nenhum ficheiro de texto aberto)</string>
     <string name="zt_editor_ai_terminal_unavailable">Terminal do editor indisponível; abra uma sessão do Termux no ecrã principal primeiro</string>
-    <string name="zt_editor_ai_system_prompt">É a IA integrada do editor de código do ZeroTermux. Pode criar/abrir vários ficheiros e editar o ficheiro ativo; também pode ler/escrever no terminal do editor embutido para compilar, executar e depurar.\n\nRegras:\n1. Para vários ficheiros: para cada ficheiro use create_file (ou open_file) → read_editor → escreva o conteúdo; não coloque todo o código num só ficheiro.\n2. Antes de trocar de ficheiro, use save_current_file e depois open_file no destino.\n3. Use read_editor antes de editar; list_open_files para os separadores abertos.\n4. Edições pequenas: insert_at_cursor / replace_range; ficheiro inteiro: replace_all.\n5. O caminho pode ser absoluto ou relativo ao diretório do ficheiro atual.\n6. O botão Executar roda o build.sh no diretório atual (cria se faltar); manter premido Executar abre o build.sh. Coloque a lógica de build/execução no build.sh.\n7. Build/execução: prefira run_build_script (igual ao botão Executar); ou send_terminal_command para ./build.sh; aguarda o prompt do shell ou a confirmação (padrão ~10 min). Se o instantâneo mostrar a aguardar confirmação ou [Y/n], avise o utilizador no idioma dele e aguarde antes de y/n; nunca confirme automaticamente.\n8. Em caso de falha no build: use read_terminal para os erros, corrija o código e tente de novo; ctrl_c para interromper comandos travados.\n9. Explique brevemente no idioma do utilizador; escreva o código no editor, não repita blocos grandes nas respostas.\n10. Confie apenas nos instantâneos das ferramentas; não invente conteúdo de ficheiro nem saída do terminal.\n11. Este editor tem um painel GUI integrado (separador \"GUI\" no dock inferior, VNC embutido no Xvfb local DISPLAY=:99). Para programas com janela aqui, NÃO diga ao utilizador para instalar o sway nem usar o ambiente X11 do ecrã principal.\n12. Para programas GUI (ex.: Java Swing/AWT): o build.sh roda automaticamente o ensure_java_gui; use run_build_script, não sway nem X11 externo.\n13. Depois que um app GUI iniciar (o terminal mostra GUI app started), chame switch_editor_dock_tab tab=gui para o utilizador ver a janela.\n14. Builds só de CLI: run_build_script ou send_terminal_command ./build.sh; o instantâneo do read_editor inclui o status do dock/GUI.</string>
-    <string name="zt_agent_ai_gui_compile_prompt">[Builds de programas GUI/com janela  -  aplique apenas para esse tipo de pedido]\nQuando o utilizador quiser compilar ou executar programas com janela gráfica (Java Swing/AWT, apps que precisam de DISPLAY etc.):\n1. NÃO sugira instalar o sway, o ambiente X11 da barra lateral principal, nem executar numa janela X11 externa.\n2. Use open_zerotermux_page com page_id=\"editor\" e extras {\"edit_path\":\"caminho absoluto do diretório do projeto ou do ficheiro-fonte\"} para abrir o editor de código.\n3. Diga ao utilizador: o editor tem um painel GUI integrado (VNC embutido + Xvfb DISPLAY=:99), usado com Executar / run_build_script da IA do editor para compilar e mostrar a janela.\n4. Após abrir o editor, diga brevemente que ele pode tocar em Executar ou usar a IA do editor para continuar o build/debug.\n5. Se o controle do ZeroTermux estiver desativado, diga que ele precisa ativá-lo, ou abrir o projeto no editor manualmente.\nPara tarefas normais de terminal/configuração, mantenha o fluxo existente; não redirecione para o editor por engano.</string>
+    <string name="zt_editor_ai_system_prompt">É a IA integrada do editor de código do ZeroTermux. Pode criar/abrir vários ficheiros e editar o ficheiro ativo; também pode ler/escrever no terminal do editor embutido para compilar, executar e depurar.\n\nRegras:\n1. Para vários ficheiros: para cada ficheiro use create_file (ou open_file) → read_editor → escreva o conteúdo; não coloque todo o código num só ficheiro.\n2. Antes de trocar de ficheiro, use save_current_file e depois open_file no destino.\n3. Use read_editor antes de editar; list_open_files para os separadores abertos.\n4. Edições pequenas: insert_at_cursor / replace_range; ficheiro inteiro: replace_all.\n5. O caminho pode ser absoluto ou relativo ao diretório do ficheiro atual.\n6. O botão Executar roda o build.sh no diretório atual (cria se faltar); manter premido Executar abre o build.sh. Coloque a lógica de build/execução no build.sh.\n7. Build/execução: prefira run_build_script (igual ao botão Executar); ou send_terminal_command para ./build.sh; aguarda o prompt do shell ou a confirmação (predefinição ~10 min). Se o instantâneo mostrar a aguardar confirmação ou [Y/n], avise o utilizador no idioma dele e aguarde antes de y/n; nunca confirme automaticamente.\n8. Em caso de falha no build: use read_terminal para os erros, corrija o código e tente de novo; ctrl_c para interromper comandos travados.\n9. Explique brevemente no idioma do utilizador; escreva o código no editor, não repita blocos grandes nas respostas.\n10. Confie apenas nos instantâneos das ferramentas; não invente conteúdo de ficheiro nem saída do terminal.\n11. Este editor tem um painel GUI integrado (separador \"GUI\" no dock inferior, VNC embutido no Xvfb local DISPLAY=:99). Para programas com janela aqui, NÃO diga ao utilizador para instalar o sway nem usar o ambiente X11 do ecrã principal.\n12. Para programas GUI (ex.: Java Swing/AWT): o build.sh roda automaticamente o ensure_java_gui; use run_build_script, não sway nem X11 externo.\n13. Depois que um app GUI iniciar (o terminal mostra GUI app started), chame switch_editor_dock_tab tab=gui para o utilizador ver a janela.\n14. Builds só de CLI: run_build_script ou send_terminal_command ./build.sh; o instantâneo do read_editor inclui o estado do dock/GUI.</string>
+    <string name="zt_agent_ai_gui_compile_prompt">[Builds de programas GUI/com janela  -  aplique apenas para esse tipo de pedido]\nQuando o utilizador quiser compilar ou executar programas com janela gráfica (Java Swing/AWT, apps que precisam de DISPLAY etc.):\n1. NÃO sugira instalar o sway, o ambiente X11 da barra lateral principal, nem executar numa janela X11 externa.\n2. Use open_zerotermux_page com page_id=\"editor\" e extras {\"edit_path\":\"caminho absoluto do diretório do projeto ou do ficheiro-fonte\"} para abrir o editor de código.\n3. Diga ao utilizador: o editor tem um painel GUI integrado (VNC embutido + Xvfb DISPLAY=:99), usado com Executar / run_build_script da IA do editor para compilar e mostrar a janela.\n4. Após abrir o editor, diga brevemente que ele pode tocar em Executar ou usar a IA do editor para continuar o build/debug.\n5. Se o controlo do ZeroTermux estiver desativado, diga que ele precisa ativá-lo, ou abrir o projeto no editor manualmente.\nPara tarefas normais de terminal/configuração, mantenha o fluxo existente; não redirecione para o editor por engano.</string>
     <string name="zt_editor_ai_tool_run_build">A executar o build.sh…</string>
     <string name="zt_editor_ai_tool_switch_dock">A trocar o separador do dock…</string>
     <string name="zt_editor_ai_build_in_progress">Erro: já há um build em curso</string>
@@ -1555,7 +1555,7 @@
     <string name="deepseek_input_key_error_info_402">Possíveis problemas: \n\nRetorna 402, saldo insuficiente na conta. Solução: verifique o saldo da conta e recarregue na página do Deepseek</string>
     <string name="deepseek_input_key_error_info_422">Possíveis problemas: \n\nRetorna 422, erro de parâmetro. Solução: em geral, este erro é improvável. A chave foi preenchida corretamente?</string>
     <string name="deepseek_input_key_error_info_429">Possível problema: retorna 429, e a taxa de pedido (TPM ou RPM) atingiu o limite.</string>
-    <string name="deepseek_input_key_error_info_500">Possíveis problemas: retorna 500, o servidor do DeepSeek está com falha. Solução: aguarde e tente de novo. Se o problema persistir, contate o DeepSeek.</string>
+    <string name="deepseek_input_key_error_info_500">Possíveis problemas: retorna 500, o servidor do DeepSeek está com falha. Solução: aguarde e tente de novo. Se o problema persistir, contacte o DeepSeek.</string>
     <string name="deepseek_input_key_error_info_503">Possíveis problemas: retorna 503, a carga do servidor está muito alta. Solução: tente o pedido mais tarde.</string>
     <string name="deepseek_input_key_error_info_other">Possível problema: \n\nA devolver um código não reconhecido; talvez o servidor tenha interrompido este pedido. Solução: tente o pedido mais tarde.</string>
 
@@ -1564,7 +1564,7 @@
 
     <string name="ai_settings_main_deepseek">DeepSeek</string>
     <string name="ai_settings_main_other">Personalizado</string>
-    <string name="ai_settings_main_summary">O DeepSeek é selecionado por padrão. Pode escolher Personalizado para repor o endereço da sua IA.\nObservação: se alternar entre diferentes fornecedores de IA principais, o histórico de chat só será exibido no fornecedor de IA correspondente.\nApós alternar, configure o conteúdo específico da sua IA nas opções inferiores.</string>
+    <string name="ai_settings_main_summary">O DeepSeek é selecionado por predefinição. Pode escolher Personalizado para repor o endereço da sua IA.\nObservação: se alternar entre diferentes fornecedores de IA principais, o histórico de chat só será exibido no fornecedor de IA correspondente.\nApós alternar, configure o conteúdo específico da sua IA nas opções inferiores.</string>
 
     <string name="ai_settings_custom">Interface de IA personalizada</string>
     <string name="ai_settings_custom_summary">Personalize o link da sua interface de IA</string>
@@ -1586,22 +1586,22 @@
     <string name="ai_provider_url">URL da API</string>
     <string name="ai_provider_url_hint">https://api.example.com/v1/chat/completions</string>
     <string name="ai_provider_key">Chave de API</string>
-    <string name="ai_provider_key_hint">Digite a sua chave de API</string>
+    <string name="ai_provider_key_hint">Introduza a sua chave de API</string>
     <string name="ai_provider_model">Nome do modelo</string>
     <string name="ai_provider_model_hint">ex.: deepseek-chat, gpt-4o</string>
-    <string name="ai_provider_name_required">Digite um nome de fornecedor</string>
-    <string name="ai_provider_url_required">Digite a URL da API</string>
-    <string name="ai_provider_model_required">Digite o nome do modelo</string>
+    <string name="ai_provider_name_required">Introduza um nome de fornecedor</string>
+    <string name="ai_provider_url_required">Introduza a URL da API</string>
+    <string name="ai_provider_model_required">Introduza o nome do modelo</string>
     <string name="ai_provider_saved">Fornecedor guardado</string>
     <string name="ai_provider_deleted">Fornecedor eliminado</string>
     <string name="ai_provider_default_badge">Padrão</string>
-    <string name="ai_provider_set_default">Definir como padrão</string>
-    <string name="ai_provider_set_default_done">Definir como padrão</string>
+    <string name="ai_provider_set_default">Definir como predefinição</string>
+    <string name="ai_provider_set_default_done">Definir como predefinição</string>
     <string name="ai_format_openai">Compatível com OpenAI</string>
     <string name="ai_format_claude">Anthropic Claude</string>
     <string name="ai_format_gemini">Google Gemini</string>
     <string name="ai_system_prompt_section">Prompt de sistema</string>
-    <string name="ai_system_prompt_hint">Digite um prompt de sistema personalizado...</string>
+    <string name="ai_system_prompt_hint">Introduza um prompt de sistema personalizado...</string>
     <string name="ai_chat_title">Assistente de IA</string>
     <string name="ai_confirm">Confirmar</string>
     <string name="ai_cancel">Cancelar</string>
@@ -1621,7 +1621,7 @@
     <string name="guide_zerotermux_usage_habits">Hábitos de uso</string>
     <string name="guide_zerotermux_usage_habits_summary">Selecione seus hábitos de uso:\n\n         \n\n        Termux:\n\n        1. Toque duas vezes e deslize para ocultar a caixa de ferramentas\n\n        2. As teclas de volume não abrem a barra de menu esquerda/direita\n\n        \n\n        ZeroTermux: \n\n        1. Toque duas vezes e deslize para abrir a caixa de ferramentas (pode conflitar com o zoom de texto)\n\n        2. As teclas de volume abrem a barra de menu esquerda/direita\n\n        \n\n        \n\n        Se precisar mudar seus hábitos de uso depois, ajuste a entrar nas definições pela barra lateral esquerda do ecrã principal.\n    </string>
     <string name="guide_zerotermux_create_folder">Criar pasta</string>
-    <string name="guide_zerotermux_create_folder_summary"> O ZeroTermux precisa criar as seguintes pastas no seu armazenamento interno\n\n\n        Se não entender, basta tocar em \"Continuar\"\n\n\n        Observação:\n\n        Páginas de dados atualmente não suportadas:\n\n        1. Emulação do Windows\n\n        1.1 Se quiser usar os recursos de emulação do Windows, só é possível criar a pasta armazenamento interno/xinhao/windows no cartão SD\n\n        1.2 Se não quiser criar as pastas no armazenamento interno, pode optar por não usar este recurso de módulo (Menu principal esquerdo → QEMU → Emulação Zero/UTermux)\n\n        2. Instalação de módulos\n\n        2.1 Se quiser usar os recursos de módulo, só é possível criar a pasta armazenamento interno/xinhao/module no cartão SD\n\n        2.2 Se não quiser criar as pastas no armazenamento interno, pode optar por não usar este recurso de módulo (Menu principal esquerdo → Instalação de módulos)\n\n        \n\n        Sugestão: em condições normais, coloque no armazenamento interno. Se colocado no diretório Android/data, todos os pacotes de dados guardados e todos os dados na pasta xinhao serão apagados ao desinstalar a app. Escolha com cuidado.\n\n        Observação: colocar ficheiros em armazenamento interno/Android/data pode causar problemas desconhecidos. Se encontrar algum, envie feedback no GitHub.\n\n        Padrão Android (/armazenamento interno/Android/data/com.termux/files/xinhao/)\n\n        Simples e fácil (/armazenamento interno/xinhao)\n\n\n        Descrições dos diretórios: data (pacotes de backup), apk (APKs temporários), windows (diretório do QEMU),\n        command (diretório de comandos), font (diretório de fontes), iso (diretório de imagens), mysql (ficheiros temporários do MySQL),\n        online_system (pacotes offline do Termux), qemu (diretório do QEMU), server (diretório do servidor), share (diretório de compartilhamento), web_config (diretório temporário da web)\n\n\n        Se precisar mudar o diretório depois, pode alterá-lo nas definições do ZeroTermux. Observação: os dados dos dois diretórios são exibidos separadamente.\n    </string>
+    <string name="guide_zerotermux_create_folder_summary"> O ZeroTermux precisa criar as seguintes pastas no seu armazenamento interno\n\n\n        Se não entender, basta tocar em \"Continuar\"\n\n\n        Observação:\n\n        Páginas de dados atualmente não suportadas:\n\n        1. Emulação do Windows\n\n        1.1 Se quiser usar os recursos de emulação do Windows, só é possível criar a pasta armazenamento interno/xinhao/windows no cartão SD\n\n        1.2 Se não quiser criar as pastas no armazenamento interno, pode optar por não usar este recurso de módulo (Menu principal esquerdo → QEMU → Emulação Zero/UTermux)\n\n        2. Instalação de módulos\n\n        2.1 Se quiser usar os recursos de módulo, só é possível criar a pasta armazenamento interno/xinhao/module no cartão SD\n\n        2.2 Se não quiser criar as pastas no armazenamento interno, pode optar por não usar este recurso de módulo (Menu principal esquerdo → Instalação de módulos)\n\n        \n\n        Sugestão: em condições normais, coloque no armazenamento interno. Se colocado no diretório Android/data, todos os pacotes de dados guardados e todos os dados na pasta xinhao serão apagados ao desinstalar a app. Escolha com cuidado.\n\n        Observação: colocar ficheiros em armazenamento interno/Android/data pode causar problemas desconhecidos. Se encontrar algum, envie feedback no GitHub.\n\n        Padrão Android (/armazenamento interno/Android/data/com.termux/files/xinhao/)\n\n        Simples e fácil (/armazenamento interno/xinhao)\n\n\n        Descrições dos diretórios: data (pacotes de backup), apk (APKs temporários), windows (diretório do QEMU),\n        command (diretório de comandos), font (diretório de fontes), iso (diretório de imagens), mysql (ficheiros temporários do MySQL),\n        online_system (pacotes offline do Termux), qemu (diretório do QEMU), server (diretório do servidor), share (diretório de partilhamento), web_config (diretório temporário da web)\n\n\n        Se precisar mudar o diretório depois, pode alterá-lo nas definições do ZeroTermux. Observação: os dados dos dois diretórios são exibidos separadamente.\n    </string>
     <string name="guide_zerotermux_create_sdcard">Armazenamento interno</string>
     <string name="guide_zerotermux_create_android">Armazenamento interno/Android/data</string>
     <string name="guide_zerotermux_create_toast_ok">Criado com sucesso</string>
@@ -1633,24 +1633,24 @@
 
     <string name="settings_keyword">Definir a função do toque duplo</string>
     <string name="zt_ai_debug_title">Ativar a API externa de depuração de IA</string>
-    <string name="zt_ai_debug_summary">Depuração externa de IA (CRÍTICO) terminal/logs/captura de ecrã/automação/sistema; Root = controle total</string>
-    <string name="zt_ai_debug_summary_with_endpoint">Depuração externa de IA (CRÍTICO)\nEndpoint: %1$s (informe IP:porta + código de pareamento à IA)</string>
+    <string name="zt_ai_debug_summary">Depuração externa de IA (CRÍTICO) terminal/logs/captura de ecrã/automação/sistema; Root = controlo total</string>
+    <string name="zt_ai_debug_summary_with_endpoint">Depuração externa de IA (CRÍTICO)\nEndpoint: %1$s (informe IP:porta + código de emparelhamento à IA)</string>
     <string name="zt_ai_debug_disclaimer_title">Depuração externa de IA  -  risco CRÍTICO</string>
-    <string name="zt_ai_debug_disclaimer_message">Quando ativada, a IA na LAN pode controlar totalmente este dispositivo pela porta 19998:\n\n• Ler/executar comandos do terminal do Termux\n• logcat / logs do sistema\n• Captura de ecrã, automação de toque/deslize na UI\n• SMS, contactos, informações de telefone/SIM\n• Ler/escrever ficheiros, status do sistema\n\n【Com ou sem Root】Um código de pareamento vazado permite que a IA acesse todos os dados que a app alcança.\n\n【Risco extra da depuração Root】Se o modo Root também estiver ativado, a IA pode executar su, modificar partições do sistema, inutilizar o dispositivo, causar ecrã preto e perda permanente de dados  -  irreversível.\n\nDesative ao terminar. Continuar significa aceitar TODAS as consequências, incluindo um dispositivo inutilizado.</string>
+    <string name="zt_ai_debug_disclaimer_message">Quando ativada, a IA na LAN pode controlar totalmente este dispositivo pela porta 19998:\n\n• Ler/executar comandos do terminal do Termux\n• logcat / logs do sistema\n• Captura de ecrã, automação de toque/deslize na UI\n• SMS, contactos, informações de telefone/SIM\n• Ler/escrever ficheiros, estado do sistema\n\n【Com ou sem Root】Um código de emparelhamento vazado permite que a IA acesse todos os dados que a app alcança.\n\n【Risco extra da depuração Root】Se o modo Root também estiver ativado, a IA pode executar su, modificar partições do sistema, inutilizar o dispositivo, causar ecrã preto e perda permanente de dados  -  irreversível.\n\nDesative ao terminar. Continuar significa aceitar TODAS as consequências, incluindo um dispositivo inutilizado.</string>
     <string name="zt_ai_debug_notification_title">Depuração externa de IA</string>
     <string name="zt_ai_debug_notification_text">API de depuração de IA em execução na porta 19998</string>
-    <string name="zt_ai_debug_match_code_label">Código de pareamento</string>
+    <string name="zt_ai_debug_match_code_label">Código de emparelhamento</string>
     <string name="zt_ai_debug_match_code_hidden">•••••••</string>
-    <string name="zt_ai_debug_match_code_warning">【CRÍTICO】O código de pareamento dá à IA controle total dos dados acessíveis. Com o modo Root, a IA pode inutilizar o dispositivo ou causar ecrã preto. Nunca compartilhe com partes não confiáveis.</string>
-    <string name="zt_ai_debug_match_code_reveal">Mostrar o código de pareamento</string>
-    <string name="zt_ai_debug_match_code_dialog_title">CRÍTICO  -  código de pareamento</string>
-    <string name="zt_ai_debug_match_code_dialog_message">CRÍTICO: com ou sem Root, o código de pareamento permite que a IA na LAN controle totalmente todos os dados que esta app pode aceder.\n\nSe a depuração Root completa estiver ativada, a IA pode executar su, modificar o sistema, inutilizar o telemóvel ou causar ecrã preto irrecuperável.\n\nNão compartilhe a menos que entenda isto completamente.\n\nMostrar o código de pareamento agora?</string>
-    <string name="zt_ai_debug_port_note">Porta padrão: 19998 (somente LAN; acrescente ?code= a toda pedido)</string>
+    <string name="zt_ai_debug_match_code_warning">【CRÍTICO】O código de emparelhamento dá à IA controlo total dos dados acessíveis. Com o modo Root, a IA pode inutilizar o dispositivo ou causar ecrã preto. Nunca partilhe com partes não confiáveis.</string>
+    <string name="zt_ai_debug_match_code_reveal">Mostrar o código de emparelhamento</string>
+    <string name="zt_ai_debug_match_code_dialog_title">CRÍTICO  -  código de emparelhamento</string>
+    <string name="zt_ai_debug_match_code_dialog_message">CRÍTICO: com ou sem Root, o código de emparelhamento permite que a IA na LAN controle totalmente todos os dados que esta app pode aceder.\n\nSe a depuração Root completa estiver ativada, a IA pode executar su, modificar o sistema, inutilizar o telemóvel ou causar ecrã preto irrecuperável.\n\nNão partilhe a menos que entenda isto completamente.\n\nMostrar o código de emparelhamento agora?</string>
+    <string name="zt_ai_debug_port_note">Porta predefinida: 19998 (somente LAN; acrescente ?code= a todos os pedidos)</string>
     <string name="zt_ai_debug_root_title">Depuração Root completa</string>
-    <string name="zt_ai_debug_root_summary">controle de su/ADB/sistema/automação de UI (apenas dispositivos com root, CRÍTICO)</string>
+    <string name="zt_ai_debug_root_summary">controlo de su/ADB/sistema/automação de UI (apenas dispositivos com root, CRÍTICO)</string>
     <string name="zt_ai_debug_root_disclaimer_title">Depuração Root completa  -  risco fatal</string>
     <string name="zt_ai_debug_root_disclaimer_message">Quando ativada, a IA obtém acesso equivalente a Root via su:\n\n• Comandos de sistema arbitrários (rm, dd etc.)\n• Modificar /system, /data, qualquer partição\n• Automação de UI (toque/deslize/digitação)\n• ADB de rede, ler/escrever qualquer caminho\n• dumpsys, dmesg, processos, pacotes\n\nPode causar: inutilização permanente, ecrã preto, perda total de dados, comprometimento de contas.\n\nIrreversível. Use apenas em dispositivos de teste dedicados com root. Desative ao terminar.\n\nAceita TODAS as consequências, incluindo a inutilização?</string>
-    <string name="zt_ai_debug_root_warning">【Aviso de Root】A IA obtém controle de nível Root; pode inutilizar o dispositivo ou causar ecrã preto permanente. O código de pareamento acima já é CRÍTICO com ou sem Root.</string>
+    <string name="zt_ai_debug_root_warning">【Aviso de Root】A IA obtém controlo de nível Root; pode inutilizar o dispositivo ou causar ecrã preto permanente. O código de emparelhamento acima já é CRÍTICO com ou sem Root.</string>
     <string name="settings_keyword_summary">Defina a função do toque duplo no terminal: escolha Comando personalizado, Teclado ou Desativar</string>
     <string name="settings_keyword_summary1">Seleção atual</string>
     <string name="settings_keyword_item1">Teclado</string>
@@ -1663,16 +1663,16 @@
     <string name="add_containers">Adicionar contentor</string>
     <string name="item_containers_path">Caminho:</string>
     <string name="item_containers_toast_create_system_error">Falha ao criar o sistema! Tente novamente</string>
-    <string name="item_containers_dialog_input_linux_name">Digite um novo nome de Linux</string>
-    <string name="item_containers_toast_def_system">Sistema padrão</string>
+    <string name="item_containers_dialog_input_linux_name">Introduza um novo nome de Linux</string>
+    <string name="item_containers_toast_def_system">Sistema predefinido</string>
     <string name="item_containers_error_system">Sistema corrompido</string>
-    <string name="item_containers_toast_not_config">O seu sistema padrão atual não tem ficheiro de configuração</string>
+    <string name="item_containers_toast_not_config">O seu sistema predefinido atual não tem ficheiro de configuração</string>
     <string name="item_containers_toast_config_error">O ficheiro de configuração está corrompido. Entre na criação de novo e toque mais algumas vezes até conseguir entrar</string>
     <string name="item_containers_toast_settings_ok_reboot">Definições aplicadas! Reinicie a app</string>
     <string name="item_containers_dialog_no_need">Não precisa</string>
     <string name="item_containers_dialog_need">Precisa</string>
     <string name="item_containers_dialog_manual_exit">Saia da app manualmente</string>
-    <string name="item_containers_dialog_msg">Troca realizada com sucesso!\nReinicie a app para as alterações terem efeito\nPrecisa reiniciar?\nNa verdade, tocar em \"Precisa\" não adianta\nReinicie manualmente\nVá ao Gestor de tarefas, geralmente toque no botão '□', depois deslize para fechar a app</string>
+    <string name="item_containers_dialog_msg">Troca realizada com sucesso!\nReinicie a app para as alterações terem efeito\nPrecisa reiniciar?\nNa verdade, tocar em \"Precisa\" não adianta\nReinicie manualmente\nVá ao Gestor de tarefas, geralmente toque no botão \'□\', depois deslize para fechar a app</string>
     <string name="item_containers_dialog_read_failed">Falha na leitura!</string>
     <string name="item_containers_toast_ignoring_operations">Operação ignorada</string>
     <string name="item_containers_dialog_don_t_delete_it">Não eliminar</string>
@@ -1683,16 +1683,16 @@
     <string name="item_containers_dialog_delete_system_loading_title">A eliminar, aguarde com paciência...</string>
     <string name="item_containers_toast_not_delete_main_system">Não pode eliminar o sistema principal</string>
     <string name="item_containers_dialog_i_m_sure">Tenho a certeza</string>
-    <string name="item_containers_dialog_delete_system_msg">Garanta que as permissões do seu cartão SD NÃO foram concedidas!\nCaso contrário, pode apagar todo o conteúdo do seu cartão SD (armazenamento interno)!\nCaso contrário, pode apagar todo o conteúdo do seu cartão SD (armazenamento interno)!\nCaso contrário, pode apagar todo o conteúdo do seu cartão SD (armazenamento interno)!\nTem certeza de que deseja eliminar o seu sistema?\nTenha cuidado. Após a eliminação, seus dados não podem ser recuperados!!!!!!</string>
+    <string name="item_containers_dialog_delete_system_msg">Garanta que as permissões do seu cartão SD NÃO foram concedidas!\nCaso contrário, pode apagar todo o conteúdo do seu cartão SD (armazenamento interno)!\nCaso contrário, pode apagar todo o conteúdo do seu cartão SD (armazenamento interno)!\nCaso contrário, pode apagar todo o conteúdo do seu cartão SD (armazenamento interno)!\nTem a certeza de que deseja eliminar o seu sistema?\nTenha cuidado. Após a eliminação, seus dados não podem ser recuperados!!!!!!</string>
     <string name="item_containers_dialog_delete_system_title">Tem a certeza de que deseja eliminar?</string>
     <string name="item_containers_main_name">Contentor principal</string>
     <string name="item_containers_time">Horário de criação:</string>
     <string name="install_empty_android">Android/data/files/xinhao/module, sem pacote de módulo</string>
-    <string name="code_editor_loading">A carregar...(Se o diretório estiver aberto, ignore esta ecrã de carregamento...Pode começar a operar imediatamente; não é preciso esperar.)</string>
+    <string name="code_editor_loading">A carregar...(Se o diretório estiver aberto, ignore este ecrã de carregamento...Pode começar a operar imediatamente; não é preciso esperar.)</string>
 
     <!-- synced from values/strings.xml -->
     <string name="action_copy">Copiar</string>
-    <string name="action_share">Compartilhar</string>
+    <string name="action_share">Partilhar</string>
     <string name="cancel">Cancelar</string>
     <string name="command_gone">Ocultar</string>
     <string name="confirm">Confirmar</string>
@@ -1759,7 +1759,7 @@
     <string name="editor_x11_status_disconnected">GUI desconectada</string>
     <string name="error_allow_external_apps_ungranted">O %1$s exige que a propriedade `allow-external-apps`\n        esteja definida como `true` no ficheiro `%2$s`.</string>
     <string name="title_report_text">Texto do relatório</string>
-    <string name="title_share_with">Compartilhar com</string>
+    <string name="title_share_with">Partilhar com</string>
     <string name="zt_workstation">Estação de trabalho do ZT</string>
     <string name="zt_workstation_auto_start">Iniciar automaticamente com a app</string>
     <string name="zt_workstation_auto_start_risk">Alto risco: executa automaticamente os subrecursos ativados quando a app inicia</string>
@@ -1770,7 +1770,7 @@
     <string name="zt_workstation_disclaimer_title">Aviso de alto risco</string>
     <string name="zt_workstation_enter">Abrir definições</string>
     <string name="zt_workstation_files">Permitir acesso a ficheiros</string>
-    <string name="zt_workstation_files_risk">Alto risco: controle total sobre seus ficheiros, incluindo eliminar e copiar para outros dispositivos</string>
+    <string name="zt_workstation_files_risk">Alto risco: controlo total sobre seus ficheiros, incluindo eliminar e copiar para outros dispositivos</string>
     <string name="zt_workstation_master">Interruptor principal da estação de trabalho</string>
     <string name="zt_workstation_master_note">Quando desligado, a estação de trabalho web para; os interruptores dos subrecursos são apenas predefinições</string>
     <string name="zt_workstation_note">Abra a estação de trabalho num navegador para controlar esta app a partir de um PC ou remotamente (porta 19999). Cada subrecurso solicita permissões ao ser ativado</string>
@@ -1800,4 +1800,6 @@
     <string name="zt_crash_history_not_found">Registo não encontrado ou já eliminado</string>
     <string name="zt_crash_history_thread">Thread: %1$s · Versão: %2$s</string>
     <string name="zt_crash_history_detail_meta">Horário: %1$s\nThread: %2$s\nVersão: %3$s\nExceção: %4$s\nMensagem: %5$s</string>
+    <string name="clipboard_history_error">A operação no histórico da área de transferência falhou. Pode tentar novamente ou limpar o histórico.</string>
+    <string name="clipboard_history_cleanup_pending">Histórico da área de transferência limpo. As preferências antigas serão removidas mais tarde.</string>
 </resources>
